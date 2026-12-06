@@ -88,8 +88,9 @@ del regalo.
 
 ## Calidad y privacidad
 
-- Priorizar móvil y comprobar también escritorio: composición, legibilidad,
-  controles táctiles cómodos, navegación clara y ausencia de desbordamientos.
+- En la V2, diseñar primero para la laptop de Jency. Comprobar también móvil:
+  recomponer la habitación para mantener legibilidad, controles táctiles cómodos,
+  navegación clara y ausencia de desbordamientos.
 - Mantener contraste suficiente, HTML semántico, foco visible y acceso
   por teclado. No depender de hover ni de gestos difíciles de descubrir.
 - Respetar `prefers-reduced-motion` con una alternativa coherente y completa.

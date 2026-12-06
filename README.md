@@ -4,7 +4,12 @@ Regalo web de cumpleaños de César (Mochi) para Jency (Hikari).
 **Versión final local 1.0.0**, con diseño, carta y textos aprobados por César.
 Sin publicar; la forma de entrega se decidirá después.
 
-## La experiencia
+La rama `v1` conserva esa entrega y su documentación. En `v2` se está
+diseñando un cuarto de cumpleaños para explorar desde la laptop de Hikari,
+con adaptación móvil. La ruta está en [`PATH.md`](PATH.md) y el avance real
+en [`STATUS.md`](STATUS.md). Por ahora, ejecutar `v2` abre la misma V1.
+
+## La experiencia ejecutable (V1)
 
 Una página de cinco momentos: bienvenida y encendido, mundo de Hikari,
 carta, rincón con «Acurrucarnos» y cierre sobre la vida cotidiana juntos.
@@ -77,7 +82,7 @@ no es autorización para publicarlo.
 - `HIKARI_CONTEXTO_MAESTRO.md`: datos personales confirmados.
 - `HIKARI_VISION_CREATIVA.md`: referencia histórica, no lista de pendientes.
 
-## Revisión en dispositivo real
+## Revisión en dispositivo real de la V1
 
 - Encender, leer y regresar a la carta desde el cierre.
 - Activar «Acurrucarnos», pulsar repetidamente y repetir al terminar.
@@ -85,4 +90,4 @@ no es autorización para publicarlo.
 - Confirmar que no hay recortes, desplazamiento horizontal ni saltos molestos.
 
 La revisión automatizada local se hizo en Chrome, no en Safari ni en un
-teléfono físico. Las verificaciones y aprobaciones vigentes están en `STATUS.md`.
+teléfono físico. El detalle histórico se conserva en `git show v1:STATUS.md`.

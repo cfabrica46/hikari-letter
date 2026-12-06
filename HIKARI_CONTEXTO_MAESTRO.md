@@ -26,6 +26,8 @@ Este documento registra lo que César ha contado sobre su relación. Las propues
 | Tiempo de relación a diciembre de 2026 | Seis años |
 | Cumpleaños de Jency | 7 de diciembre |
 | Modalidad de la relación | A distancia, entre Perú y Colombia |
+| Ciudades actuales | Jency vive en Palmira, Colombia; César en Lima, Perú |
+| Edad que cumple Jency el 7 de diciembre de 2026 | 23 años |
 | Encuentro presencial | Se vieron en 2026 |
 | Próximo encuentro | Enero de 2027, aproximadamente un mes después del cumpleaños |
 | Duración que César espera compartir en el próximo encuentro | Aproximadamente un mes juntos |
@@ -66,6 +68,13 @@ de asesinatos; tiene seis gatos y le fascinan los gatos. La vibra gótica
 morado-negro es la percepción cariñosa de César, no una etiqueta impuesta.
 Estos datos también se recogieron en `PATH.md`. No se han confirmado música
 favorita ni sueños profesionales; no inventarlos.
+
+Para la V2, César añade que Jency es colombiana, tiene muchos rulos y usa
+bastante su laptop. Su gato más apegado se llama **Saga**: es blanco y negro,
+con más blanco que negro, tiene un muñón en la pata delantera derecha, es
+peleonero con los otros gatos y le gusta estar junto a ella. No se ha indicado
+el patrón exacto de sus manchas. El misterio del paquete propuesto en `PATH.md`
+es una escena imaginada, no un recuerdo de Saga.
 
 ## 6. El encuentro de 2026
 
