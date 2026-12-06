@@ -4,12 +4,13 @@ Regalo web de cumpleaños de César (Mochi) para Jency (Hikari).
 **Versión final local 1.0.0**, con diseño, carta y textos aprobados por César.
 Sin publicar; la forma de entrega se decidirá después.
 
-La rama `v1` conserva esa entrega y su documentación. En `v2` se está
-diseñando un cuarto de cumpleaños para explorar desde la laptop de Hikari,
-con adaptación móvil. La ruta está en [`PATH.md`](PATH.md) y el avance real
-en [`STATUS.md`](STATUS.md). Por ahora, ejecutar `v2` abre la misma V1.
+La rama `v1` conserva esa entrega y su documentación. Ejecutar `v2` abre
+el primer prototipo del cuarto de cumpleaños, diseñado para laptop con
+adaptación móvil: toca el pastel para encender o soplar las velas y el
+sobre para leer. Al volver, el cuarto conserva su estado durante la visita.
+Ruta: [`PATH.md`](PATH.md). Pruebas y aprobación pendiente: [`STATUS.md`](STATUS.md).
 
-## La experiencia ejecutable (V1)
+## La experiencia guardada en `v1`
 
 Una página de cinco momentos: bienvenida y encendido, mundo de Hikari,
 carta, rincón con «Acurrucarnos» y cierre sobre la vida cotidiana juntos.
@@ -52,7 +53,8 @@ La compilación queda en `dist/`. Debe servirse mediante HTTP; abrir
 
 - `index.html`: estructura, carta, dedicatorias y textos aprobados.
 - `src/style.css`: paleta, tipografía del sistema y composición responsive.
-- `src/main.js`: encendido con GSAP y alternativa de movimiento reducido.
+- `src/main.js`: ciclo de las velas, celebración y foco al entrar y salir de la carta.
+- `src/cuarto.svg` y `src/pastel.svg`: escenario y pastel de la V2.
 - `src/refugio.svg`: ilustración original y simbólica, no una habitación ni un gato real.
 - `src/rincon.svg`: Hikari y Mochi simbólicos, gato y hogar compartido;
   se anima inline en el rincón y se muestra en calma al cierre.

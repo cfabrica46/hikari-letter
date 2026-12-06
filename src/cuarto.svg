@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <defs>
+    <linearGradient id="sky" x2=".35" y2="1"><stop stop-color="#232038"/><stop offset=".67" stop-color="#655471"/><stop offset="1" stop-color="#aa8195"/></linearGradient>
+    <linearGradient id="velvet" x2="1" y2="0"><stop stop-color="#372238"/><stop offset=".35" stop-color="#815570"/><stop offset=".55" stop-color="#462f4b"/><stop offset=".8" stop-color="#79516b"/><stop offset="1" stop-color="#35243e"/></linearGradient>
+    <linearGradient id="linen" x2=".14" y2="1"><stop stop-color="#ac7e87"/><stop offset=".42" stop-color="#865e76"/><stop offset="1" stop-color="#4d354e"/></linearGradient>
+    <radialGradient id="lampglow"><stop stop-color="#ffd797" stop-opacity=".52"/><stop offset=".55" stop-color="#cf8b77" stop-opacity=".16"/><stop offset="1" stop-color="#cf8b77" stop-opacity="0"/></radialGradient>
+    <pattern id="stitch" width="24" height="12" patternUnits="userSpaceOnUse"><path d="m0 6 6-4 6 4-6 4Z" stroke="#ead0b4" opacity=".52"/><circle cx="18" cy="6" r="1.5" fill="#ead0b4"/></pattern>
+    <clipPath id="glass"><path d="M226 316V158a117 117 0 0 1 234 0v158Z"/></clipPath>
+  </defs>
+  <!-- The moon window sits behind the furniture, above the birthday table. -->
+  <path d="M211 328V157a132 132 0 0 1 264 0v171Z" fill="#382a3d" stroke="#b69391" stroke-width="3"/>
+  <path d="M218 324V157a125 125 0 0 1 250 0v167Z" stroke="#84637c" stroke-width="3"/>
+  <g clip-path="url(#glass)">
+    <path fill="url(#sky)" d="M220 35h250v285H220z"/>
+    <path d="M385 77a28 28 0 1 0 25 40 31 31 0 0 1-25-40Z" fill="#ffe3ac"/>
+    <g fill="#ead9c5"><circle cx="286" cy="106" r="1.4"/><circle cx="432" cy="153" r="1.6"/><circle cx="254" cy="172" r="1.2"/><circle cx="315" cy="63" r="1.2"/><circle cx="374" cy="171" r="1"/><path d="m308 141 2-6 2 6 6 2-6 2-2 6-2-6-6-2Z"/></g>
+    <path d="M218 258q52-40 88-32t65-17 99-12v130H218Z" fill="#796781"/>
+    <path d="M215 275q59-46 105-21t73-1 80-11v81H215Z" fill="#594d68"/>
+    <path d="M216 304q67-34 112-15t139-28v67H216Z" fill="#40384f"/>
+    <path d="M342 33v290m-122-135h247" stroke="#4b3b50" stroke-width="7"/>
+    <path d="M347 36v282m-128-126h250" stroke="#b29499" opacity=".62"/>
+  </g>
+  <path d="M198 320h289l-7 11H203Z" fill="#aa8892" stroke="#523d54" stroke-width="2"/>
+  <path d="M443 25q32 70 9 175l-9 119q16-10 24 1 12-8 26 0l-15-110q-8-78 23-178Z" fill="url(#velvet)"/>
+  <path d="m451 210 29 2-1 7-29-3Z" fill="#c5a374"/>
+  <!-- A little framed pressed flower. -->
+  <path d="m126 125 30-21 28 21" stroke="#a98581"/>
+  <path d="M122 124h65v94h-65Z" fill="#523a50" stroke="#b78f80" stroke-width="3"/>
+  <path d="M128 130h53v82h-53Z" fill="#83677b" stroke="#cfaa95"/>
+  <g stroke="#e5c8ab" stroke-linecap="round"><path d="M148 201q13-28 10-56m-4 39q-18-3-16-15 14 3 16 15Zm3-12q13-3 15-14-12 2-15 14Z"/><path d="M157 155q-13-7-10-12 7 0 10 8-4-15 2-15 5 6 0 15 5-10 11-8 1 6-12 12Z" fill="#d4b3a5"/></g>
+  <!-- A shaded lamp, books with gilded spines, and the empty reading chair. -->
+  <ellipse cx="86" cy="291" rx="109" ry="114" fill="url(#lampglow)"/>
+  <path d="M48 390h147v9H48Zm10 9h7v60h-7Zm117 0h7v60h-7Z" fill="#715065" stroke="#382c3a" stroke-width="2"/>
+  <path d="M81 301v75m-18 4q17-12 35 0Z" stroke="#b68b63" stroke-width="5"/>
+  <path d="m53 245 52-2 19 57q-40 12-88 1Z" fill="#efc898" stroke="#906756" stroke-width="2"/>
+  <path d="m61 248-10 50m22-50-4 52m14-52 4 52m8-52 11 50" stroke="#bc947c" stroke-width="2"/>
+  <ellipse cx="80" cy="301" rx="43" ry="4" fill="#ffdfaa"/>
+  <path d="M101 376h63v12h-63Z" fill="#98839c"/><path d="M106 379h56v6h-56Z" fill="#d7bfac"/>
+  <path d="m110 367 57-6 1 10-57 6Z" fill="#b58688"/>
+  <path d="M503 360q-20-81 13-107 20-17 59-17h54q45 0 54 49l-5 75Z" fill="url(#velvet)" stroke="#a87e8d" stroke-width="3"/>
+  <path d="M518 334q-11-75 23-81 65-15 109 2 17 8 16 71" stroke="#ad8594" stroke-width="2"/>
+  <path d="M504 333q-27-27-36-6l13 66q3 18 27 20h164q18 0 22-18l13-65q-5-21-23-12-15 5-17 28l-3 22H517Z" fill="#684b64" stroke="#3d3047" stroke-width="4"/>
+  <path d="M516 354q70-18 149-5l-2 26q-73 5-145-1Z" fill="#987487" stroke="#553e57" stroke-width="2"/>
+  <path d="m501 410-6 38m177-38 5 38" stroke="#614653" stroke-width="9"/>
+  <path d="M598 345q22-10 45-3l10 73q-25 6-49 0Z" fill="#b297a8"/><path d="m607 351 7 59m5-61 7 63m5-60 7 60m-32 4 1 8m8-8 1 8m8-8 1 8m8-8 1 8m8-8 1 8" stroke="#77617e" stroke-width="2"/>
+  <!-- Embroidered tablecloth in the foreground. -->
+  <path d="M69 436q18-20 62-22l554-6q48 0 71 27l37 42-17 64q-28 11-65-1-48 16-101 5-67 13-124 2-54 12-116 2-80 13-142-1-57 10-108-4-68 9-102-10l-4-43Z" fill="url(#linen)" stroke="#473448" stroke-width="3"/>
+  <path d="M69 436q23-18 65-18l552-6q42 0 66 24l31 38q-220 35-764 15Z" fill="#bc9199"/>
+  <path d="M71 437q210 14 681-1M22 488q467 21 759-12" stroke="#e2bdaf" opacity=".65" stroke-width="2"/>
+  <path d="M22 518q420 32 752-3v10q-359 27-750 2Z" fill="url(#stitch)"/>
+  <path d="m111 493 8 51m109-50-1 53m146-51-3 51m241-55-4 53m105-62-2 56" stroke="#563d54" opacity=".35" stroke-width="3"/>
+</svg>

@@ -1,19 +1,24 @@
 # Hikari — Estado actual
 
-**Etapa:** planificación de la V2. La aplicación ejecutable sigue siendo la
-1.0.0 local aprobada por César. No se ha iniciado el prototipo del cuarto.
+**V2, checkpoint 1 · El cuarto y el deseo:** prototipo local implementado.
+Pendiente de revisión visual y aprobación de César. La entrega 1.0.0
+aprobada sigue en `v1` (`efde50f`).
 
-- **Versiones:** la rama local `v1` guarda la entrega completa y sus documentos
-  originales en `efde50f`; `main` conserva esa misma revisión. `v2` parte de
-  ella para documentar y revisar la nueva dirección.
-- **Dirección acordada:** cuarto de cumpleaños ilustrado, diseñado primero
-  para la laptop de Jency y adaptado a móvil. Pastel de 23 años, carta con
-  acceso directo, Hikari con sus rulos y Saga en el sillón. El minijuego es
-  un apartado opcional. Recorrido y criterios de revisión en `PATH.md`.
-- **Verificación:** en esta etapa solo cambia documentación. Para los
-  resultados de compilación, interacción y accesibilidad de la V1, consultar
-  `git show v1:STATUS.md`. No hay pruebas visuales ni de ejecución de V2.
-- **Siguiente paso:** revisar esta ruta con César. Al acordar el inicio del
-  checkpoint 1, preparar la muestra del cuarto con el ciclo del pastel y la
-  carta accesible. El arte, los textos nuevos y el prototipo esperan revisión.
-- **Distribución:** local; sin autorización para publicar.
+- **Ejecutable:** cuarto ilustrado para laptop con mesa, ventana y lámpara;
+  pastel de 23 con encendido, reflejo, soplido y guirnalda. El sobre abre la
+  carta desde la entrada. Volver devuelve el foco al sobre y conserva el estado
+  del pastel durante la visita. En móvil, la dedicatoria queda sobre la mesa.
+- **Ejecución:** `npm run dev` para desarrollo, o `npm run build` y
+  `npm run preview` para producción local. Abrir la URL que indique Vite.
+- **Verificado:** compilación correcta. En Chrome local headless, capturas e
+  interacción a 1280×720, 1366×768, 390×844 y 320×568: ambos objetos accesibles
+  en el primer encuadre y sin desbordamiento horizontal. Comprobados el ciclo
+  por teclado, estados intermedios del encendido, resultado del soplido,
+  apertura y regreso de la carta, foco y movimiento reducido. Comparado el
+  texto completo de la carta con `v1`: idéntico. Sin excepciones JS en el recorrido.
+- **Límites:** tamaños móviles emulados; no probado en dispositivo físico,
+  Safari ni lector de pantalla.
+- **Revisión de César:** abrir en su laptop y valorar si reconoce los dos
+  objetos sin ayuda, si el tiempo y la luz del deseo le gustan y si quiere
+  quedarse en ese cuarto. Afinar la muestra antes de incorporar el abrazo
+  con Saga (checkpoint 2). Minijuego y distribución siguen pendientes.

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 235" fill="none">
+  <defs>
+    <linearGradient id="icing" x2=".85" y2="1"><stop stop-color="#f7d6c4"/><stop offset=".55" stop-color="#dfaebc"/><stop offset="1" stop-color="#bb829e"/></linearGradient>
+    <linearGradient id="metal" x2="1" y2="0"><stop stop-color="#936c67"/><stop offset=".4" stop-color="#f0cf9c"/><stop offset=".65" stop-color="#cf9e7d"/><stop offset="1" stop-color="#97706b"/></linearGradient>
+    <g id="berry"><path d="M-8 0q-2-8 5-8 5 2 7 0 8 0 5 9-4 10-10 10-6-2-7-11Z" fill="#91475f" stroke="#803b56"/><path d="m-4-8 4 1 3-5 1 6 5 1-6 2-4-2Z" fill="#79785d"/><path d="m-4 0 1 1m5 2 1 1" stroke="#f4c4a9" stroke-linecap="round"/></g>
+  </defs>
+  <ellipse cx="150" cy="221" rx="102" ry="10" fill="#67465c" opacity=".34"/>
+  <path d="M136 181h28q-5 24 10 29 26 5 28 11-50 12-103 0 4-7 28-11 15-6 9-29Z" fill="url(#metal)" stroke="#976f6c" stroke-width="2"/>
+  <ellipse cx="150" cy="179" rx="124" ry="21" fill="url(#metal)" stroke="#85616a" stroke-width="2"/>
+  <ellipse cx="150" cy="175" rx="122" ry="19" fill="#f2d6b4" stroke="#b88f88" stroke-width="2"/>
+  <path d="M43 114q100-32 214 0v58q-6 18-108 19-99-1-106-19Z" fill="url(#icing)" stroke="#a56f86" stroke-width="2"/>
+  <path d="M44 135q15 31 39 12 20 34 47 9 23 30 49 0 24 22 46-8 18 14 31-11" stroke="#ad708c" stroke-width="5"/>
+  <path d="M44 132q15 31 39 12 20 34 47 9 23 30 49 0 24 22 46-8 18 14 31-11" stroke="#fbe0d0" stroke-width="4"/>
+  <ellipse cx="150" cy="114" rx="107" ry="22" fill="#fae0ce" stroke="#cb98aa" stroke-width="2"/>
+  <ellipse cx="150" cy="114" rx="97" ry="17" stroke="#d5a8b3" stroke-width="3" stroke-dasharray="2 5"/>
+  <path d="m46 173q92 29 207 0" stroke="#f1c4c3" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 6"/>
+  <use href="#berry" transform="translate(65 110) rotate(-20)"/><use href="#berry" transform="translate(90 103) scale(.85)"/><use href="#berry" transform="translate(199 102) rotate(15)"/><use href="#berry" transform="translate(226 110) rotate(25)"/>
+  <path d="M127 90v18m39-18v19" stroke="#b58c70" stroke-width="4"/>
+  <path d="m130 42 0-8m41 8v-8" stroke="#644555" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Hand-piped numeral candles; the wicks align with the two flames. -->
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M113 56q1-16 17-15 19 1 10 20-4 8-27 29h32m13-43q17-13 27 0 7 14-13 20 24-1 16 17-10 16-30 2" stroke="#9d6d84" stroke-width="13"/>
+    <path d="M113 54q1-16 17-15 19 1 10 20-4 8-27 29h32m13-43q17-13 27 0 7 14-13 20 24-1 16 17-10 16-30 2" stroke="#ffe2af" stroke-width="8"/>
+  </g>
+</svg>
