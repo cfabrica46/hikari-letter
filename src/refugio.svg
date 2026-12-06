@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 660" fill="none">
+  <defs>
+    <linearGradient id="wall" x1="280" y1="24" x2="280" y2="607" gradientUnits="userSpaceOnUse"><stop stop-color="#39234f"/><stop offset="1" stop-color="#251a32"/></linearGradient>
+    <linearGradient id="night" x1="320" y1="110" x2="320" y2="392" gradientUnits="userSpaceOnUse"><stop stop-color="#171525"/><stop offset="1" stop-color="#493252"/></linearGradient>
+    <linearGradient id="curtain" x1="126" x2="207" gradientUnits="userSpaceOnUse"><stop stop-color="#302038"/><stop offset=".5" stop-color="#654466"/><stop offset="1" stop-color="#39263f"/></linearGradient>
+    <radialGradient id="warm"><stop stop-color="#e9b66a" stop-opacity=".22"/><stop offset="1" stop-color="#e9b66a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="seat" x1="360" y1="422" x2="360" y2="539" gradientUnits="userSpaceOnUse"><stop stop-color="#796080"/><stop offset="1" stop-color="#49314e"/></linearGradient>
+    <pattern id="paper" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="2" r=".5" fill="#dec8e8" opacity=".07"/><circle cx="5" cy="6" r=".4" fill="#dec8e8" opacity=".05"/></pattern>
+  </defs>
+  <!-- An original, symbolic refuge, not a depiction of a real room or pet. -->
+  <path d="M41 570V265C41 132 148 25 280 25s239 107 239 240v305Z" fill="url(#wall)" stroke="#9a78ac" stroke-opacity=".35"/>
+  <path d="M54 569V266C54 140 155 39 280 39s226 101 226 227v303" stroke="#b99ada" stroke-opacity=".13"/>
+  <path d="M41 570h478l-32 30H72Z" fill="#34263d"/>
+  <path d="M72 600h415" stroke="#9871a3" stroke-opacity=".3"/>
+  <path d="m110 581 49-11m254 0 40 14M250 571v20" stroke="#97709d" stroke-opacity=".18"/>
+  <!-- Window and its quiet sky -->
+  <path d="M179 365V222a115 115 0 0 1 230 0v143Z" fill="#1f182a" stroke="#85678f" stroke-width="7"/>
+  <path d="M190 354V222a104 104 0 0 1 208 0v132Z" fill="url(#night)"/>
+  <circle cx="335" cy="182" r="29" fill="#e1c9b5"/>
+  <circle cx="346" cy="171" r="27" fill="#252035"/>
+  <g fill="#ddc7e6"><circle cx="226" cy="202" r="1.5"/><circle cx="278" cy="149" r="1"/><circle cx="368" cy="238" r="1.4"/><circle cx="251" cy="267" r="1"/><circle cx="309" cy="233" r="1"/><circle cx="380" cy="186" r="1"/><path d="m250 176 1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5Z"/></g>
+  <path d="M190 331q44-45 88-12t120-12v47H190Z" fill="#49334f"/>
+  <path d="M190 345q70-39 123-4t85-10v23H190Z" fill="#5b3c60"/>
+  <path d="M293 113v247m-109-89h219" stroke="#8c6c96" stroke-width="5"/>
+  <path d="M165 365h258v10H165Z" fill="#997a9c"/>
+  <path d="M168 111q21 20 25 51l-11 130-20 91h-40q43-117 31-228Z" fill="url(#curtain)"/>
+  <path d="M161 150q15 85-8 175m17-143q7 74-10 123" stroke="#b38ab2" stroke-opacity=".17"/>
+  <path d="M151 309h28l-3 9h-28Z" fill="#c4a377"/>
+  <!-- Small framed botanical drawing -->
+  <path d="M80 255h53v76H80Z" fill="#241c2d" stroke="#8e7094" stroke-width="2"/>
+  <path d="M87 262h39v62H87Z" fill="#bda6b5" fill-opacity=".14"/>
+  <path d="M106 315v-39m0 22q-18-3-11-14 11 0 11 14Zm0-8q17-5 12-15-12 3-12 15Z" stroke="#b99cb6" stroke-width="1.2"/>
+  <!-- Pool of light -->
+  <ellipse cx="210" cy="425" rx="151" ry="145" fill="url(#warm)"/>
+  <!-- Books and table -->
+  <path d="M112 445h139v13H112Z" fill="#9a7186"/>
+  <path d="M123 458h8v101h-8Zm108 0h8v101h-8Z" fill="#63465f"/>
+  <path d="M139 428h78v13h-78Z" fill="#b39baf"/>
+  <path d="M145 431h66v6h-66Z" fill="#dcc9c6"/>
+  <path d="M132 415h70v12h-70Z" fill="#6f6889"/>
+  <path d="M137 418h61v5h-61Z" fill="#baafc3"/>
+  <path d="m151 413-8-44 15-3 8 44Z" fill="#a786a4"/>
+  <path d="m155 412-6-36" stroke="#d9bcb5"/>
+  <!-- Lamp -->
+  <path d="M209 383v56m-18 2h37" stroke="#c69c6f" stroke-width="4" stroke-linecap="round"/>
+  <path d="m187 335-15 48h74l-15-48Z" fill="#e7c494" stroke="#f2d3a1"/>
+  <path d="M180 377h58m-42-39-7 38m29-38 7 38" stroke="#c29b75" stroke-opacity=".5"/>
+  <ellipse cx="209" cy="384" rx="35" ry="4" fill="#f5d8a3"/>
+  <!-- Armchair -->
+  <path d="M293 490v-62q0-33 34-33h81q34 0 34 33v62Z" fill="url(#seat)" stroke="#a07ba3" stroke-opacity=".4"/>
+  <path d="M313 444v-17q0-14 16-14h76q17 0 17 14v18" stroke="#b38db1" stroke-opacity=".3"/>
+  <path d="M291 468q-18-20-24-1l6 54q0 14 20 14h143q20 0 20-14l6-54q-6-19-23 1v33H291Z" fill="#684b70"/>
+  <path d="M294 489q72-15 143 0v20H294Z" fill="#96739a"/>
+  <path d="m292 535-5 28m145-28 6 28" stroke="#a58086" stroke-width="7"/>
+  <!-- Folded throw -->
+  <path d="M389 481q15-8 34-1l8 62q-20 5-35-1Z" fill="#b39aba"/>
+  <path d="m400 490 5 45m5-47 5 45m-18 10 1 9m8-9 1 9m8-9 1 9m8-9 1 9" stroke="#705779" stroke-width="1.5"/>
+  <!-- A fictional sleeping cat -->
+  <path d="M319 479q-8-27 21-30 30-4 47 24 5 9-9 12h-48Z" fill="#292231"/>
+  <path d="m313 464 1-21 14 10 15-8 3 20q-12 18-26 9Z" fill="#302737"/>
+  <path d="m318 451 2 8 6-3m12-4-5 5 7 2" fill="#9a748f"/>
+  <path d="m321 466 5 2 4-2m6-1 4 1" stroke="#c4a9bf" stroke-linecap="round" stroke-width="1.3"/>
+  <path d="M379 471q26 10 10 16h-36" stroke="#292231" stroke-width="9" stroke-linecap="round"/>
+  <!-- Floor details -->
+  <ellipse cx="342" cy="566" rx="126" ry="13" fill="#ae87a3" fill-opacity=".1"/>
+  <path d="M70 490h36v52H70Z" fill="#503950"/><path d="M76 495h24v41H76Z" stroke="#967493" stroke-opacity=".4"/>
+  <path d="M87 491v-51m0 28q-21-7-15-21 17 2 15 21Zm0-13q20-8 17-24-19 5-17 24Z" fill="#6c5a75" stroke="#9b829c" stroke-width="1.5"/>
+  <path d="M41 570V265C41 132 148 25 280 25s239 107 239 240v305Z" fill="url(#paper)"/>
+</svg>

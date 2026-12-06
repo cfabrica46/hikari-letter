@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 600" fill="none" role="img" aria-labelledby="corner-art-title corner-art-desc">
+  <title id="corner-art-title">El rincón de Hikari y Mochi</title>
+  <desc id="corner-art-desc">Dos pequeños personajes simbólicos, uno violeta y otro color miel, comparten un sofá bajo una ventana de luna. Un gato descansa en su regazo, entre libros y luz cálida.</desc>
+  <defs>
+    <linearGradient id="corner-wall" x1="280" y1="20" x2="280" y2="560" gradientUnits="userSpaceOnUse"><stop stop-color="#402953"/><stop offset="1" stop-color="#261a32"/></linearGradient>
+    <linearGradient id="corner-sky" x1="280" y1="80" x2="280" y2="330" gradientUnits="userSpaceOnUse"><stop stop-color="#1c192d"/><stop offset="1" stop-color="#533855"/></linearGradient>
+    <linearGradient id="hikari-cloak" x1="245" y1="328" x2="245" y2="440" gradientUnits="userSpaceOnUse"><stop stop-color="#baa0d5"/><stop offset="1" stop-color="#87669e"/></linearGradient>
+    <linearGradient id="mochi-cloak" x1="313" y1="328" x2="313" y2="440" gradientUnits="userSpaceOnUse"><stop stop-color="#f1d6a8"/><stop offset="1" stop-color="#c09a72"/></linearGradient>
+    <radialGradient id="corner-warm"><stop stop-color="#f2c98b" stop-opacity=".24"/><stop offset="1" stop-color="#f2c98b" stop-opacity="0"/></radialGradient>
+    <pattern id="corner-texture" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".5" fill="#f2eaf7" opacity=".06"/></pattern>
+  </defs>
+  <path d="M30 545V267C30 131 142 20 280 20s250 111 250 247v278Z" fill="url(#corner-wall)" stroke="#9673a5" stroke-opacity=".5"/>
+  <path d="M43 544V267C43 138 149 34 280 34s237 104 237 233v277" stroke="#b99ada" stroke-opacity=".13"/>
+  <path d="M30 545h500l-30 28H60Z" fill="#392a40"/>
+  <path d="M70 574h420" stroke="#a481a8" stroke-opacity=".25"/>
+  <path d="M179 316V191a101 101 0 0 1 202 0v125Z" fill="url(#corner-sky)" stroke="#94769b" stroke-width="6"/>
+  <path d="M280 91v225m-101-76h202" stroke="#94769b" stroke-width="4"/>
+  <path d="M166 319h228v9H166Z" fill="#a78aa5"/>
+  <path d="M328 130a25 25 0 1 0 20 38 26 26 0 0 1-20-38Z" fill="#e9d2b4"/>
+  <g fill="#e3cee8"><circle cx="224" cy="167" r="1.4"/><circle cx="311" cy="210" r="1"/><circle cx="353" cy="265" r="1.4"/><circle cx="244" cy="267" r="1"/><path d="m250 132 1.5 5 5 1.5-5 1.5-1.5 5-1.5-5-5-1.5 5-1.5Z"/></g>
+  <path d="M183 299q50-31 95-6t100-5v25H183Z" fill="#66466b" opacity=".6"/>
+  <!-- Drapery and a little shelf of stories. -->
+  <path d="M170 97q22 39 8 107l-25 125h-28q33-98 30-189Z" fill="#604065"/>
+  <path d="M165 137q7 72-16 155" stroke="#ad83b1" stroke-opacity=".24"/>
+  <path d="M143 275h26l-2 8h-26Z" fill="#bf9a73"/>
+  <path d="M72 270h69v7H72Z" fill="#a17d93"/>
+  <path d="M79 268v-50h13v50m5 0v-40h12v40m8-1-6-44 12-2 6 44" fill="#84658e" stroke="#c3a5bd" stroke-width="1.2"/>
+  <path d="M82 229h7m-7 28h7m12-20h5m9-5 10-1" stroke="#e2c8b1"/>
+  <path d="M428 214h48v66h-48Z" fill="#2b2036" stroke="#95719d"/>
+  <path d="m452 229 3 9 9 3-9 3-3 9-3-9-9-3 9-3Zm-9 33h18" stroke="#bd9abf" stroke-width="1.2"/>
+  <ellipse cx="280" cy="532" rx="167" ry="18" fill="#a27e9b" opacity=".12"/>
+  <ellipse cx="132" cy="386" rx="114" ry="138" fill="url(#corner-warm)"/>
+  <!-- Side table, tea, and lamp. -->
+  <path d="M70 421h84v9H70Zm9 9h5v99h-5Zm62 0h5v99h-5Z" fill="#8a647e"/>
+  <path d="M99 409h43v10H99Z" fill="#bd9ea9"/><path d="M104 412h34v4h-34Z" fill="#e1cbbc"/>
+  <path d="M81 393h17v12q-8 7-17 0Zm17 2q14-2 6 8h-6" fill="#aa879f" stroke="#d6b7c2" stroke-width="1.2"/>
+  <path d="M129 345v59m-13 2h27" stroke="#c39a71" stroke-width="3"/>
+  <path d="m111 310-13 36h62l-13-36Z" fill="#e6c18a" stroke="#f2d5a6"/>
+  <path d="m118 314-6 28m26-28 7 28" stroke="#a88466" opacity=".5"/>
+  <!-- A generously sized shared sofa. -->
+  <path d="M166 434v-70q0-28 28-28h176q28 0 28 28v70Z" fill="#65496e" stroke="#a17ca7" stroke-opacity=".5"/>
+  <path d="M180 376v-12q0-13 17-13h167q18 0 18 13v12" stroke="#b58db8" stroke-opacity=".3"/>
+  <path d="M167 440q-21-18-27 1l7 48q2 16 23 16h220q22 0 24-16l7-48q-7-19-26-1v26H167Z" fill="#795782"/>
+  <path d="M168 460q114-17 227 0v18H168Z" fill="#a17da4"/>
+  <path d="m172 505-8 29m224-29 8 29" stroke="#ba9698" stroke-width="7"/>
+  <!-- These are invented, symbolic characters, not physical portraits. -->
+  <g class="hikari-character">
+    <path d="M210 420q-4-52 34-62 38 10 37 62l-9 20h-51Z" fill="url(#hikari-cloak)"/>
+    <path d="M208 341q0-37 36-39 36 2 36 39 0 32-36 36-36-4-36-36Z" fill="#cbb3e2"/>
+    <path d="M211 330q8-32 33-28 31 3 35 31-17-6-28-19-16 17-40 16Z" fill="#71517f"/>
+    <path d="m231 342 4 2 4-2m13 0 4 2 4-2" stroke="#4c345b" stroke-width="2" stroke-linecap="round"/>
+    <path d="M241 354q4 3 8 0" stroke="#80577f" stroke-width="1.5" stroke-linecap="round"/>
+    <ellipse cx="224" cy="351" rx="5" ry="2.5" fill="#ac7eae" opacity=".55"/><ellipse cx="265" cy="351" rx="5" ry="2.5" fill="#ac7eae" opacity=".55"/>
+    <path d="m236 380 8 8 8-8" stroke="#e0c6ec" stroke-width="1.5"/>
+    <path d="M224 397q14 18 37 18" stroke="#d2b8e5" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <g class="mochi-character">
+    <path d="M281 420q-2-52 34-62 37 10 37 62l-9 20h-52Z" fill="url(#mochi-cloak)"/>
+    <path d="M279 341q0-37 36-39 36 2 36 39 0 32-36 36-36-4-36-36Z" fill="#edcfaa"/>
+    <path d="M282 329q7-27 33-27 29 0 34 27-17-2-24-14-13 13-43 14Z" fill="#9b7965"/>
+    <path d="m300 342 4 2 4-2m13 0 4 2 4-2" stroke="#694b40" stroke-width="2" stroke-linecap="round"/>
+    <path d="M311 354q4 3 8 0" stroke="#9a6d63" stroke-width="1.5" stroke-linecap="round"/>
+    <ellipse cx="295" cy="351" rx="5" ry="2.5" fill="#ce9488" opacity=".6"/><ellipse cx="336" cy="351" rx="5" ry="2.5" fill="#ce9488" opacity=".6"/>
+    <path d="M336 397q-14 18-37 18" stroke="#f0d6b3" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <!-- A shared blanket, with an original fictional cat on their laps. -->
+  <path d="M198 434q82-17 164 0l8 52q-82 14-180 0Z" fill="#b59bc0"/>
+  <path d="m207 443-6 36m21-39-4 40m122-39 5 38m-145 10-2 8m13-7-1 8m13-7v8m126-8 1 8m12-10 2 8" stroke="#7f618b" stroke-width="1.5"/>
+  <g class="cuddle-cat">
+    <path d="M254 427q-7-22 18-27 23-3 37 20 6 9-9 13h-34Z" fill="#302536"/>
+    <path d="m249 415 1-17 12 8 12-7 2 17q-13 15-23 8Z" fill="#382b3e"/>
+    <path d="m254 404 1 6 5-2m9-3-4 4 6 1" fill="#b48caa"/>
+    <path d="m254 417 4 2 4-2m5-1 4 1" stroke="#d4b9cb" stroke-width="1.4" stroke-linecap="round"/>
+    <path class="cat-tail" d="M301 420q24 8 9 15h-30" stroke="#302536" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <!-- Finite celebratory accents; invisible until activated by JavaScript. -->
+  <g class="cuddle-sparks" opacity="0" fill="#f2c98b">
+    <path class="cuddle-spark" d="m197 300 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/>
+    <path class="cuddle-spark" d="m365 288 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/>
+    <path class="cuddle-spark" d="m280 275 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/>
+    <path class="cuddle-spark" d="m228 273 2 4 4 2-4 2-2 4-2-4-4-2 4-2Z" fill="#cbb3e2"/>
+    <path class="cuddle-spark" d="m330 265 2 4 4 2-4 2-2 4-2-4-4-2 4-2Z" fill="#cbb3e2"/>
+  </g>
+  <path d="M30 545V267C30 131 142 20 280 20s250 111 250 247v278Z" fill="url(#corner-texture)" pointer-events="none"/>
+</svg>
