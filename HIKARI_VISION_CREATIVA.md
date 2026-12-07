@@ -1,7 +1,7 @@
 # Hikari — Visión creativa y referencia de producto
 
 > **Naturaleza:** propuesta inicial, flexible y evolutiva.
-> **Proyecto:** regalo digital de cumpleaños para Jency, de parte de César (Mochi).
+> **Proyecto:** regalo digital de cumpleaños para Jenci, de parte de César (Mochi).
 > **Documento factual asociado:** `HIKARI_CONTEXTO_MAESTRO.md`.
 > **Fecha de referencia:** 6 de diciembre de 2026.
 
@@ -22,7 +22,7 @@ La historia real no se debe modificar para adaptarla al diseño. Para cualquier 
 
 ## 2. Visión del producto
 
-Crear una pequeña experiencia web romántica e interactiva que Jency pueda abrir desde su celular el día de su cumpleaños (7 de diciembre). En vez de recibir únicamente un texto por WhatsApp, recibe una experiencia hecha especialmente para ella, con una carta personal como elemento principal.
+Crear una pequeña experiencia web romántica e interactiva que Jenci pueda abrir desde su celular el día de su cumpleaños (7 de diciembre). En vez de recibir únicamente un texto por WhatsApp, recibe una experiencia hecha especialmente para ella, con una carta personal como elemento principal.
 
 La experiencia debería sentirse íntima, delicada, sorprendente, fluida y personal. Lo más importante no es demostrar complejidad técnica, sino lograr que se sienta querida, celebrada y reconocida.
 
@@ -33,17 +33,17 @@ El resultado ideal es algo que pueda volver a visitar con gusto, incluso despué
 1. **Impresión visual:** una primera pantalla memorable y una identidad estética propia.
 2. **Armonía visual:** composición, tipografía, color, espaciado, fotografía y movimiento que se sientan parte del mismo universo.
 3. **Interactividad significativa:** pequeñas acciones que despierten curiosidad, ternura o complicidad.
-4. **Intuición:** que Jency pueda recorrer la experiencia sin tutoriales, instrucciones técnicas ni confusión.
+4. **Intuición:** que Jenci pueda recorrer la experiencia sin tutoriales, instrucciones técnicas ni confusión.
 5. **Legibilidad y emoción:** que el contenido pueda leerse con comodidad, especialmente la carta.
 6. **Simplicidad técnica:** que el proyecto sea comprensible, fácil de modificar y publicar, sin infraestructura innecesaria.
 
 ## 3. Concepto creativo propuesto: Hikari — Mi luz
 
-Hikari significa «luz» y es el apodo que César le dio a Jency cuando eran adolescentes. Está asociado a la forma en que ella lo acompañaba en etapas que él sentía oscuras.
+Hikari significa «luz» y es el apodo que César le dio a Jenci cuando eran adolescentes. Está asociado a la forma en que ella lo acompañaba en etapas que él sentía oscuras.
 
 Una posible metáfora visual es una pequeña luz que aparece en la oscuridad y que, conforme avanza el recorrido, ilumina el entorno. El concepto puede unir historia, distancia, encuentro y futuro.
 
-No debe interpretarse como que Jency tiene la obligación de salvar a César. La luz representa el cariño, la presencia y la historia que ambos comparten.
+No debe interpretarse como que Jenci tiene la obligación de salvar a César. La luz representa el cariño, la presencia y la historia que ambos comparten.
 
 ### Referencias de dirección artística
 
@@ -77,11 +77,11 @@ El número seis hace referencia a sus seis años de relación. Esta estructura e
 | I. El comienzo | «Cuando tenía 16 años, encontré una luz.» | Una luz aparece en la oscuridad; introducción al origen de Hikari. |
 | II. Crecimos juntos | Los años desde 2020 y las distintas etapas compartidas. | Recuerdos breves, fotografías y una línea temporal si aporta valor. |
 | III. Nuestro encuentro | Dejar de estar al otro lado de una pantalla. | Dos luces se encuentran; fotografías reales y momentos cotidianos. |
-| IV. Tu cumpleaños | Todo lo que César quiere expresar a Jency. | Apertura de un sobre o revelación de la carta, seguida de una lectura tranquila. |
-| V. Cada día más cerca | El próximo encuentro y el primer vuelo de Jency. | Una ruta luminosa, un avión y una cuenta regresiva, si se dispone de la fecha exacta. |
+| IV. Tu cumpleaños | Todo lo que César quiere expresar a Jenci. | Apertura de un sobre o revelación de la carta, seguida de una lectura tranquila. |
+| V. Cada día más cerca | El próximo encuentro y el primer vuelo de Jenci. | Una ruta luminosa, un avión y una cuenta regresiva, si se dispone de la fecha exacta. |
 | VI. Nuestro futuro | Construir una vida juntos, compartir viajes y formar una familia. | Un ambiente más cálido, un pequeño hogar iluminado o un horizonte compartido. |
 
-La narrativa debe mantener el cumpleaños como celebración central. La relación a distancia, el apoyo del pasado y los planes futuros son partes del mensaje, no motivos para desplazar el protagonismo de Jency.
+La narrativa debe mantener el cumpleaños como celebración central. La relación a distancia, el apoyo del pasado y los planes futuros son partes del mensaje, no motivos para desplazar el protagonismo de Jenci.
 
 ## 5. Carta principal: borrador creativo de referencia
 
@@ -171,7 +171,7 @@ Estas ideas son independientes y opcionales. No es necesario implementarlas toda
 
 ### 6.1. Un besito para Mochi
 
-Una pequeña escena con dos personajes tiernos que representen simbólicamente a Hikari y Mochi. Jency puede pulsar un botón para darle besitos a Mochi; aparecen corazones, cambia su expresión y aumenta un contador.
+Una pequeña escena con dos personajes tiernos que representen simbólicamente a Hikari y Mochi. Jenci puede pulsar un botón para darle besitos a Mochi; aparecen corazones, cambia su expresión y aumenta un contador.
 
 Posibles mensajes según la cantidad de pulsaciones:
 
@@ -194,7 +194,7 @@ El contador puede permanecer en memoria durante la visita; no necesita backend, 
 
 ### 6.3. Próximo encuentro
 
-Una representación del primer vuelo de Jency y una cuenta regresiva hasta el reencuentro. Puede utilizar una ilustración sencilla o una trayectoria simbólica; no necesita un mapa real ni información de vuelos en vivo.
+Una representación del primer vuelo de Jenci y una cuenta regresiva hasta el reencuentro. Puede utilizar una ilustración sencilla o una trayectoria simbólica; no necesita un mapa real ni información de vuelos en vivo.
 
 Confirmar la fecha, hora y zona horaria de llegada antes de publicar una cuenta regresiva. Si no están disponibles, utilizar una dedicatoria sobre enero de 2027 sin un contador ficticio. Definir también un estado adecuado cuando llegue el día o la fecha haya pasado.
 
@@ -216,7 +216,7 @@ La destinataria no necesita comprender cómo funciona el sitio; simplemente debe
 - Evitar exceso de corazones, efectos, degradados, tarjetas o estilos inconexos. La decoración debe tener sentido narrativo.
 - Usar movimiento con intención: anticipar, revelar, conectar o celebrar; no animar todo por defecto.
 - Mantener suficiente contraste, blancos de lectura y áreas táctiles cómodas.
-- Permitir avanzar al ritmo de Jency, sin desplazamiento forzado ni tiempos de espera obligatorios.
+- Permitir avanzar al ritmo de Jenci, sin desplazamiento forzado ni tiempos de espera obligatorios.
 - Respetar la preferencia de movimiento reducido (`prefers-reduced-motion`) y ofrecer una experiencia legible sin animaciones.
 - Evitar pantallas en blanco, cargas pesadas, desbordamientos horizontales o efectos que ralenticen el celular.
 - No esconder información esencial detrás de interacciones difíciles de descubrir.
@@ -291,9 +291,9 @@ Esta tabla orienta decisiones, no establece requisitos de aceptación rígidos. 
 - La primera pantalla transmite una identidad personal, no la apariencia de una plantilla genérica.
 - Se entiende cómo comenzar, avanzar y llegar a la carta desde un celular sin ayuda.
 - La experiencia conserva una estética coherente y el movimiento se siente deliberado.
-- Jency puede leer el texto completo sin distracciones ni interacciones obligatorias.
+- Jenci puede leer el texto completo sin distracciones ni interacciones obligatorias.
 - Las referencias a Hikari, Mochi y su historia hacen que el regalo sea reconociblemente suyo.
 - No aparecen hechos inventados, fotografías falsas presentadas como recuerdos ni fechas incorrectas.
 - El proyecto puede editarse y publicarse sin complejidad innecesaria.
 
-La pregunta final no es cuántas tecnologías o animaciones se utilizaron, sino si el regalo se siente hecho específicamente para Jency y transmite lo que César quiere decirle.
+La pregunta final no es cuántas tecnologías o animaciones se utilizaron, sino si el regalo se siente hecho específicamente para Jenci y transmite lo que César quiere decirle.

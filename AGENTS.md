@@ -1,6 +1,6 @@
 # Hikari
 
-Experiencia web romántica de cumpleaños para Jency (Hikari), de César
+Experiencia web romántica de cumpleaños para Jenci (Hikari), de César
 (Mochi). La tecnología es un medio para expresar cariño, no el propósito
 del regalo.
 
@@ -14,7 +14,7 @@ del regalo.
 - No inventar recuerdos, preferencias, fotografías ni fechas. Preguntar
   o marcar explícitamente el contenido provisional.
 - Mantener una voz íntima, natural, afectuosa y ligeramente juguetona.
-  Celebrar a Jency sin reducirla a su papel de apoyo emocional ni convertir
+  Celebrar a Jenci sin reducirla a su papel de apoyo emocional ni convertir
   el regalo en un relato centrado exclusivamente en César.
 - Confirmar con César la carta final y los datos pendientes antes de publicar.
 
@@ -36,7 +36,7 @@ del regalo.
   Cada efecto debe aportar emoción, significado o claridad; evitar destellos
   peligrosos, saturación y movimiento permanente que compita con la carta.
 - La carta es el centro emocional. Su lectura debe ser tranquila, a ritmo
-  de Jency, sin esperas obligatorias ni juegos que bloqueen el acceso.
+  de Jenci, sin esperas obligatorias ni juegos que bloqueen el acceso.
 
 ## Colaboración y proceso
 
@@ -88,7 +88,7 @@ del regalo.
 
 ## Calidad y privacidad
 
-- En la V2, diseñar primero para la laptop de Jency. Comprobar también móvil:
+- En la V2, diseñar primero para la laptop de Jenci. Comprobar también móvil:
   recomponer la habitación para mantener legibilidad, controles táctiles cómodos,
   navegación clara y ausencia de desbordamientos.
 - Mantener contraste suficiente, HTML semántico, foco visible y acceso

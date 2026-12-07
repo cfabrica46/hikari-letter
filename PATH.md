@@ -8,7 +8,7 @@ puede pedir un deseo, abrir su carta o quedarse en el sillón con Saga.
 Es un lugar imaginado para ella, no una reproducción de su casa.
 
 La rama `v1` conserva la experiencia de cinco momentos y su carta aprobada.
-En `v2` la unidad del recorrido será **una misma habitación**: Jency reconoce
+En `v2` la unidad del recorrido será **una misma habitación**: Jenci reconoce
 dónde está, elige un objeto y al volver encuentra las cosas como las dejó.
 La celebración ocurre en el pastel; la carta conserva su espacio de lectura;
 el juego es un desvío opcional. El cuarto debe valer la visita aun si nunca juega.
@@ -20,7 +20,7 @@ el juego es un desvío opcional. El cuarto debe valer la visita aun si nunca jue
   sillón con Hikari y Saga queda al fondo. La ventana permite ver el reflejo
   de las velas. En una laptop de poca altura deberían verse pastel y carta
   desde la entrada, sin tener que bajar por una portada. Referencias de prueba:
-  1366 × 768 y 1280 × 720; no son requisitos del dispositivo de Jency.
+  1366 × 768 y 1280 × 720; no son requisitos del dispositivo de Jenci.
 - **En móvil, recomponer.** Acercar la mesa y redistribuir el acceso al sillón
   en vez de encoger toda la ilustración. Un toque debe bastar para elegir un
   objeto; ni apuntar con precisión, ni arrastrar, ni pasar el cursor deben ser
@@ -43,7 +43,7 @@ el juego es un desvío opcional. El cuarto debe valer la visita aun si nunca jue
 | Paquete de Lima para Palmira | Apartado opcional de misterio. Seguir la cinta entre Nicolás, Mimin, Hechi, Iris y Salem hasta descubrir el moño en la cola de Saga. Al liberarlo, Saga se queda con la caja. Se puede visitar a cualquiera y salir en cualquier momento. Cada nueva entrada restablece el paquete, incluso la caja de Saga, sin afectar al pastel, la carta ni el abrazo. |
 
 Saga es mayormente blanco con negro, tiene un muñón en la pata delantera
-derecha y es muy apegado a Jency. La travesura del paquete es ficción del
+derecha y es muy apegado a Jenci. La travesura del paquete es ficción del
 regalo. Si hace falta precisión en sus manchas, consultar a César; no se
 necesita una foto para probar la composición. Las frases nuevas, las poses y
 el remate del juego son propuestas para revisar, no textos o arte aprobados.

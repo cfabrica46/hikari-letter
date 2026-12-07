@@ -1,6 +1,6 @@
 # Hikari
 
-Regalo web de cumpleaños de César (Mochi) para Jency (Hikari).
+Regalo web de cumpleaños de César (Mochi) para Jenci (Hikari).
 **Versión final local 1.0.0**, con diseño, carta y textos aprobados por César.
 Sin publicar; la forma de entrega se decidirá después.
 
@@ -74,7 +74,7 @@ expresiones temporales del regalo de cumpleaños de diciembre de 2026.
 La carta conserva esa voz del momento; no se actualiza automáticamente.
 
 Quedan por decidir privacidad, alojamiento y forma de compartirlo.
-César desea que Jency pueda conservarlo y explorar más adelante algo como
+César desea que Jenci pueda conservarlo y explorar más adelante algo como
 un acceso directo. **No hay PWA, manifest, service worker, instalación ni
 soporte offline implementados.** Un acceso directo no implica funcionamiento offline.
 
