@@ -9,6 +9,8 @@ el cuarto de cumpleaños, diseñado para laptop con adaptación móvil. Toca el
 pastel para encender o soplar las velas, el sobre para leer o el sillón para
 acercarte a Hikari, Mochi y Saga. El abrazo y las velas conservan su estado
 al cambiar de lugar durante la visita.
+El paquete junto a los libros abre un misterio opcional: una cinta conecta a
+los seis gatos de Hikari. Se puede dejar y retomar sin interrumpir el cumpleaños.
 Ruta: [`PATH.md`](PATH.md). Pruebas y aprobación pendiente: [`STATUS.md`](STATUS.md).
 
 ## La experiencia guardada en `v1`

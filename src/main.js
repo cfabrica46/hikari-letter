@@ -1,11 +1,14 @@
 import { gsap } from 'gsap';
 import roomArt from './cuarto.svg?raw';
+import './paquete.js';
 
 const room = document.querySelector('.room');
 const cake = document.querySelector('#cake');
 const cakeLabel = document.querySelector('#cake-label');
 const wish = document.querySelector('#wish');
 const reading = document.querySelector('#lectura');
+const parcelView = document.querySelector('#paquete');
+const parcelLink = document.querySelector('#envio');
 const envelope = document.querySelector('#sobre');
 const chair = document.querySelector('#asiento');
 const chairTitle = document.querySelector('#sillon');
@@ -103,10 +106,14 @@ function focusView(event) {
   room.dataset.view = atChair ? 'chair' : 'table';
   room.setAttribute('aria-labelledby', atChair ? 'sillon' : 'room-title');
   frameChair(Boolean(event) && wasAtChair !== atChair && location.hash !== '#lectura');
-  if (atChair) {
+  if (location.hash === '#paquete') {
+    parcelView.focus({ preventScroll: true });
+  } else if (atChair) {
     chairTitle.focus({ preventScroll: true });
   } else if (location.hash === '#lectura') {
     reading.focus({ preventScroll: true });
+  } else if (location.hash === '#envio' || event?.oldURL.endsWith('#paquete')) {
+    parcelLink.focus({ preventScroll: true });
   } else if (location.hash === '#asiento' || wasAtChair) {
     chair.focus({ preventScroll: true });
   } else if (event || location.hash === '#sobre') {

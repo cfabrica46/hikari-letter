@@ -86,6 +86,10 @@
         <path d="m213 397-12-1m13 3-11 3m28-5 12-3m-12 5 12 1" stroke="#967f87" stroke-width="1"/>
       </g>
       <path d="m209 408-1 6q0 5 4 5 4 0 5-5m11-3-1 13q0 5 6 4l3-2" fill="#f4ebe2" stroke="#aa9396" stroke-width="1.6" stroke-linecap="round"/>
+      <g class="saga-box" display="none">
+        <path d="m198 415 27 4 22-5-2 16-20 6-25-6Z" fill="#c4957c" stroke="#967076"/>
+        <path d="m198 415 27 4-3 6-28-5Zm27 4 22-5 4 4-22 7Z" fill="#e3bf9d" stroke="#ad827b"/>
+      </g>
     </g>
   </g>
   <!-- Embroidered tablecloth in the foreground. -->

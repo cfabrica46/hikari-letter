@@ -71,10 +71,23 @@ favorita ni sueños profesionales; no inventarlos.
 
 Para la V2, César añade que Jency es colombiana, tiene muchos rulos y usa
 bastante su laptop. Su gato más apegado se llama **Saga**: es blanco y negro,
-con más blanco que negro, tiene un muñón en la pata delantera derecha, es
-peleonero con los otros gatos y le gusta estar junto a ella. No se ha indicado
+con más blanco que negro, tiene un muñón en la pata delantera derecha y
+le gusta estar junto a ella. César aclara que busca a los otros gatos para
+jugar o molestarlos, y que suelen gruñirle o terminar peleándose. No se ha indicado
 el patrón exacto de sus manchas. El misterio del paquete propuesto en `PATH.md`
 es una escena imaginada, no un recuerdo de Saga.
+
+Los otros cinco gatos que César describió para el recorrido:
+
+- **Nicolás:** parecido a Saga, blanco y negro y más grande. No se lleva bien
+  con los demás; César lo llama «el villano» en broma.
+- **Mimin:** blanco, gordito, peludito y muy amoroso.
+- **Hechi:** calicó, fina y hermosa, con una expresión que César llama «sobrada».
+- **Iris:** atigrada gris, muy bonita y de carácter fuerte. A César le gustó mucho.
+- **Salem:** gata negra y asustadiza.
+
+Los rincones, reacciones al moño y dibujos son ficción ilustrada para el regalo;
+las manchas concretas no se han confirmado con referencias.
 
 ## 6. El encuentro de 2026
 

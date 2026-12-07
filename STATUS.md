@@ -1,23 +1,22 @@
 # Hikari — Estado actual
 
-**V2, checkpoint 2 · Habitar el cuarto:** implementado y verificado localmente;
-pendiente de revisión de César. César dio el visto bueno al checkpoint 1
-(`5eb0a4f`). La V1 aprobada permanece en la rama `v1` (`efde50f`).
+**V2, checkpoint 3 · La travesura de Saga:** implementado en local, pendiente
+de la revisión de César. Checkpoints 1 y 2 aprobados; la entrega V1 permanece
+en la rama `v1`.
 
-- **Ejecutable:** el sillón se puede elegir desde la mesa, en cualquier orden
-  con el pastel y la carta. Al acercarse, «Acurrucarnos» reúne a Mochi y a
-  Hikari, con sus rulos; Saga se arrima e inclina la cabeza de su lado.
-  La misma ilustración conserva la pose al volver al cuarto. Se puede repetir
-  el abrazo, abrir la carta o salir incluso durante la animación.
-- **Cómo abrirlo:** `npm run dev`, o `npm run build` y `npm run preview` para
-  producción local. Abrir en la laptop la dirección que indique Vite.
-- **Verificado:** producción compilada y probada en Chrome headless a
-  1280×720, 1366×768, 390×844 y 320×568. Capturas, acercamiento y regreso,
-  teclado, foco, toque emulado, repetición rápida, salida a mitad del abrazo
-  y cambio a movimiento reducido. Los tres objetos entran en el primer
-  encuadre; velas y abrazo mantienen su estado durante la visita. Carta
-  íntegra frente a `v1`. Sin excepciones JS en los recorridos probados.
-- **Límites:** sin prueba en teléfono físico, Safari ni lector de pantalla.
-- **Revisión de César:** valorar en su laptop el parecido simbólico de Hikari
-  y Saga y el ritmo del abrazo. Si aprueba el checkpoint 2, acordar una pista
-  y su remate antes de construir el misterio opcional. Distribución pendiente.
+- **Ejecutable:** el paquete de Lima abre un recorrido ilustrado por Nicolás,
+  Mimin, Hechi, Iris, Salem y Saga. Se puede seguir la cinta en orden, elegir
+  un gato o salir y retomar donde se dejó durante la visita. Al liberar el
+  moño, Saga se instala en la caja; la caja también se ve junto a Hikari al
+  regresar al sillón. El resto del cumpleaños funciona sin abrir el paquete.
+- **Ejecución:** `npm run dev`; para producción local, `npm run build` y
+  `npm run preview`. Abrir la dirección que indique Vite.
+- **Verificado:** producción en Chrome headless a 1280×720, 1366×768, 390×844
+  y 320×568. Capturas, interacción por teclado y toque emulado; seis paradas,
+  atajo a Saga, abandono y regreso a mitad, desenlace, carta, foco, estado
+  de las velas y abrazo con la caja. Recorrido previo sin entrar al paquete,
+  movimiento reducido y acceso directo. Sin excepciones JS en las pruebas.
+- **Límites:** sin prueba en dispositivo físico, Safari ni lector de pantalla.
+- **Revisión de César:** contrastar los retratos y las voces con los seis gatos
+  que conoce. Tras su aprobación queda el checkpoint 4 de revisión local
+  completa. Sin publicación autorizada.

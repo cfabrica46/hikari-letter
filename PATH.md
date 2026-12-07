@@ -39,7 +39,7 @@ el juego es un desvío opcional. El cuarto debe valer la visita aun si nunca jue
 | Mesa de cumpleaños | Encender las velas **2** y **3**, tomarse un momento para pedir un deseo y soplar con un clic, toque o teclado. Se apagan las llamas y se despliega una guirnalda; la lámpara mantiene cálido el cuarto. Sin micrófono ni tiempo límite. |
 | Sobre | Abrir la carta completa desde el primer instante, incluso sin encender nada. Leer sin movimiento alrededor. Al cerrar, volver al sobre con el foco y el estado del cuarto conservados durante la visita. |
 | Sillón | Acercarse y activar «Acurrucarnos». Reaprovechar el abrazo de la V1; distinguir a Hikari por sus rulos y dar a Saga un gesto propio: acomodarse junto a ella. |
-| Paquete de Lima para Palmira | Apartado opcional de misterio. Como hipótesis de diseño, seguir una cinta hasta Saga y descubrirlo instalado en la caja. Salir en cualquier momento. No desbloquea el pastel, la carta ni el abrazo. |
+| Paquete de Lima para Palmira | Apartado opcional de misterio. Seguir la cinta entre Nicolás, Mimin, Hechi, Iris y Salem hasta descubrir el moño en la cola de Saga. Al liberarlo, Saga se queda con la caja. Se puede visitar a cualquiera sin completar una colección y salir en cualquier momento. No desbloquea el pastel, la carta ni el abrazo. |
 
 Saga es mayormente blanco con negro, tiene un muñón en la pata delantera
 derecha y es muy apegado a Jency. La travesura del paquete es ficción del
