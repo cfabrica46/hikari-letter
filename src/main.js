@@ -2,6 +2,7 @@ import { gsap } from 'gsap';
 import roomArt from './cuarto.svg?raw';
 import { resetParcel } from './paquete.js';
 import { presentNavigation, showWelcome } from './presentacion.js';
+import { sound } from './sonido.js';
 
 const room = document.querySelector('.room');
 const cake = document.querySelector('#cake');
@@ -44,6 +45,7 @@ function frameChair(animate) {
 
 hugButton.addEventListener('click', () => {
   if (hug?.isActive()) return;
+  sound('hug');
   hugButton.setAttribute('aria-disabled', 'true');
   hugNote.textContent = 'Un poquito más cerca…';
   hug = gsap.timeline({
@@ -55,6 +57,7 @@ hugButton.addEventListener('click', () => {
       hugButton.textContent = 'Acurrucarnos otra vez ♡';
       hugNote.textContent = 'Así, cerquita. Saga se quedó de tu lado, jeje.';
       illustration.querySelector('desc').textContent = 'Hikari y Mochi están acurrucados bajo la manta. Saga, blanco y negro, apoya la cabeza junto a Hikari.';
+      gsap.set('.hug-heart', { opacity: 0 });
     },
   });
   if (hasHugged) {
@@ -68,6 +71,11 @@ hugButton.addEventListener('click', () => {
     .to('.mochi-character', { x: 0, rotation: -3, duration: 0.95 }, 'closer')
     .to('.saga', { x: 2, y: 0, duration: 0.7 }, 'closer+=0.48')
     .to('.saga-head', { rotation: 11, duration: 0.4 }, 'closer+=1');
+  if (!reducedMotion.matches) {
+    hug.fromTo('.hug-heart', { opacity: 0, y: 8, scale: 0.6, transformOrigin: '50% 50%' },
+      { opacity: 1, y: -8, scale: 1, duration: 0.45 }, 'closer+=0.4')
+      .to('.hug-heart', { opacity: 0, y: -26, duration: 0.55 }, 'closer+=0.95');
+  }
   if (reducedMotion.matches) hug.progress(1);
   else hug.play();
 });
@@ -84,6 +92,7 @@ cake.addEventListener('click', (event) => {
   rest();
   const lighting = room.dataset.cake !== 'lit';
   room.dataset.cake = lighting ? 'lit' : 'celebrated';
+  sound(lighting ? 'light' : 'blow');
   cakeLabel.textContent = lighting ? 'Soplar las velitas' : 'Pedir otro deseo';
   wish.textContent = lighting ? 'Pide un deseo, mi Hikari. Sopla cuando quieras.' : 'Felices 23, mi niña bonita. Que ese deseo se te cumpla.';
 

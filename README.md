@@ -12,6 +12,15 @@ alternativa en un único HTML que funciona sin conexión.
 
 **Versión actual: 2.0.0.** La primera versión se conserva en la rama `v1`.
 
+### Prueba de sonido
+
+En `experimento/ambiente-sonoro` se prueba una melodía ambiental original
+con Web Audio, efectos sintetizados para las acciones y maullidos estilizados
+al visitar a los gatos. La música comienza con una interacción y baja durante
+la carta; música y efectos se pueden silenciar por separado. El abrazo
+incluye un corazón breve. Sin recursos externos ni nuevas dependencias.
+Esta prueba aún no está integrada en `main`; la copia portátil no se regeneró.
+
 ## Aspectos técnicos
 
 - **Escena SVG interactiva:** ilustraciones locales con elementos animables

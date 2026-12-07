@@ -47,6 +47,7 @@
   <path d="M598 345q22-10 45-3l10 73q-25 6-49 0Z" fill="#b297a8"/><path d="m607 351 7 59m5-61 7 63m5-60 7 60m-32 4 1 8m8-8 1 8m8-8 1 8m8-8 1 8m8-8 1 8" stroke="#77617e" stroke-width="2"/>
   <!-- The V1 characters share the same seat in both camera views. -->
   <g transform="translate(376 45) scale(.755)">
+    <path class="hug-heart" opacity="0" d="M281 295q-18-12-18-23 0-15 12-13 5 0 6 6 5-9 13-5 15 9-13 35Z" fill="#e6a1b6" stroke="#f6d0cc" stroke-width="1.5"/>
     <g class="hikari-character">
       <path d="M210 420q-4-52 34-62 38 10 37 62l-9 20h-51Z" fill="#9775a3" stroke="#6b506f" stroke-width="2"/>
       <path d="M204 354q-12-4-8-16-8-9 1-18-3-11 7-16 1-12 15-12 6-12 18-7 10-9 20 0 13-4 20 9 12 2 12 14 10 9 4 20 8 14-3 23 2 14-12 17l-60-1q-13 3-14-13Z" fill="#50364e" stroke="#b18b9b" stroke-width="1.8"/>

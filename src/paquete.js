@@ -1,5 +1,6 @@
 import catArt from './gatos.svg?raw';
 import { gsap } from 'gsap';
+import { sound } from './sonido.js';
 
 // Texts and symbolic portraits follow the ribbon, not a collection checklist.
 const cats = [
@@ -66,6 +67,7 @@ function visit(index) {
   current = index;
   const cat = cats[index];
   const atSaga = cat.id === 'saga';
+  sound(atSaga && claimed ? 'tap' : 'cat', index);
   reaction?.revert();
   parcel.dataset.cat = cat.id;
   portrait.setAttribute('href', `#cat-${cat.id}`);

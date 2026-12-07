@@ -1,5 +1,22 @@
 # Hikari — Estado actual
 
+## Experimento sonoro
+
+- Rama `experimento/ambiente-sonoro`, creada desde `main` (`4d60eff`).
+  Música ambiental procedural, efectos para acciones y navegación, maullidos
+  estilizados en las seis paradas, campanitas al soplar y acorde al abrazo.
+  Corazón breve en el abrazo, omitido con movimiento reducido.
+- Controles independientes para música y efectos, también accesibles en los
+  diálogos de entrada y carta. Inicio tras gesto, música atenuada al leer,
+  suspensión al ocultar la pestaña y efectos anteriores cortados al repetir.
+- Build y pruebas automatizadas en Chrome: señal de audio no nula tras un
+  clic real, ausencia de contexto antes del gesto, controles de silencio,
+  atenuación, seis gatos, corazón y movimiento reducido. Sin excepciones JS;
+  ancho de 320 px sin desbordamiento horizontal. Capturas revisadas.
+- Falta la escucha de César para validar timbre, volumen y personalidad:
+  verificar una señal no sustituye una revisión auditiva. Sin prueba física
+  de Windows/Safari. No integrado en `main` ni regenerado el HTML portátil.
+
 **Versión 2.0.0:** checkpoint 3 revisado por César. Ajustes de bienvenida, carta y
 reinicio implementados en local; pendientes de su visto bueno antes de la
 revisión final. La entrega V1 permanece en la rama `v1`.

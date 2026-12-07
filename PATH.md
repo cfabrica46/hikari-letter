@@ -87,3 +87,14 @@ de Windows, sin comandos, conexión ni dependencia de Vercel. Generar con
 Se conserva el desarrollo web habitual y no se añade infraestructura.
 Verificar apertura directa mediante `file://`; confirmar en Windows antes
 de la entrega. Esta copia no autoriza publicar el regalo en Internet.
+
+## Prueba de ambiente sonoro
+
+César pidió experimentar desde `main` en una rama auxiliar con música
+ambiental continua y efectos en las acciones, sin regenerar la copia portátil.
+Usar Web Audio sin dependencias ni recursos externos: música suave iniciada
+por un gesto, maullidos estilizados, papel/telón, velas, abrazo y navegación.
+Controles separados para música y efectos, silencio completo posible,
+pausa al ocultar la pestaña y música más baja durante la carta.
+El abrazo incorpora un corazón breve, respetando movimiento reducido.
+Validar con César el resultado audible antes de integrar en `main`.
