@@ -1,115 +1,114 @@
-# Hikari
+# Hikari — Un deseo para tus 23
 
-Regalo web de cumpleaños de César (Mochi) para Jenci (Hikari).
-**Versión final local 1.0.0**, con diseño, carta y textos aprobados por César.
-Sin publicar; la forma de entrega se decidirá después.
+Preparé este regalo de cumpleaños para mi novia Jenci, mi Hikari.
+Yo soy César, aunque para ella soy Mochi. Quise regalarle un pequeño
+cuarto donde pudiera celebrar, leer lo que le escribí y quedarse un ratito.
 
-La rama `v1` conserva esa entrega y su documentación. Ejecutar `v2` abre
-el telón de cumpleaños. «Abrir mi regalo» descubre el cuarto, diseñado para
-laptop con adaptación móvil. El telón reaparece al recargar o al confirmar
-«Volver a empezar». Toca el
-pastel para encender o soplar las velas, el sobre para leer o el sillón para
-acercarte a Hikari, Mochi y Saga. El abrazo y las velas conservan su estado
-al cambiar de lugar durante la visita.
-El paquete junto a los libros abre un misterio opcional: una cinta conecta a
-los seis gatos de Hikari. Cada entrada al paquete comienza con la primera
-pista, sin reiniciar el abrazo ni las velas. Al abrir el sobre, la solapa
-se levanta y sale la carta; «Leer ahora» permite saltar la transición.
-Ruta: [`PATH.md`](PATH.md). Pruebas y aprobación pendiente: [`STATUS.md`](STATUS.md).
+**Versión 2.0.0.** Conservo la primera versión en la rama `v1`.
+La revisión local completa y la prueba en Windows siguen pendientes;
+registro las verificaciones reales en [`STATUS.md`](STATUS.md).
 
-## La experiencia guardada en `v1`
+## El regalo
 
-Una página de cinco momentos: bienvenida y encendido, mundo de Hikari,
-carta, rincón con «Acurrucarnos» y cierre sobre la vida cotidiana juntos.
-Lectura sin bloqueos ni esperas; abrazo opcional, celebración breve y
-alternativa completa de movimiento reducido.
+Al entrar, un telón le desea feliz cumpleaños. Desde ahí puede descubrir
+el cuarto o ir directamente a la carta, sin esperas obligatorias.
 
-Vite + JavaScript, HTML semántico, CSS, SVG y GSAP, sin framework ni backend.
-Fuentes del sistema e ilustraciones originales locales; sin audio,
-analítica, cuentas, almacenamiento remoto ni recursos personales externos.
+- Preparé un pastel con velitas **2 y 3** para que pida un deseo y las apague.
+- Guardé la carta en un sobre: al abrirlo, la hoja sale y ocupa la pantalla.
+- Dibujé a Hikari con sus rulos y a nosotros dos en el sillón, listos para
+  acurrucarnos con Saga a su lado.
+- Dejé un paquete con una cinta que pasa por sus seis gatos: Nicolás, Mimin,
+  Hechi, Iris, Salem y Saga. Es un recorrido opcional que empieza de nuevo
+  cada vez que entra, sin cambiar las velas ni el abrazo.
+- Incluí «Volver a empezar», con confirmación, para regresar al telón y
+  reiniciar todo el regalo.
 
-## Desarrollo
+Diseñé primero para su laptop y adapté la composición a móvil. Mantuve
+la lectura tranquila y una alternativa para movimiento reducido.
 
-### Copia portátil para Jenci
+## La copia que puedo entregarle
 
-El archivo `portable/Abrir mi regalo.html` contiene el regalo completo y
-se abre con doble clic en un navegador moderno, sin Internet ni servidor.
-Solo enviar ese HTML, no el proyecto ni los documentos personales.
-Si el medio de envío bloquea HTML, enviarlo dentro de un ZIP y pedirle
-que lo extraiga antes de abrirlo.
+`portable/Abrir mi regalo.html` contiene todo el regalo en un único archivo.
+Jenci puede guardarlo en su escritorio y abrirlo con doble clic en un
+navegador moderno: no necesita Internet, comandos, instalaciones ni Vercel.
 
-Para regenerarlo después de editar el regalo: `npm run build:portable`.
-La carpeta `portable/` es una salida generada, excluida de Git.
-Probado con `file://` y red deshabilitada en Chrome de macOS; pendiente
-comprobar en Chrome o Edge de Windows.
+Si el medio de envío bloquea HTML, puedo enviárselo dentro de un ZIP para
+que lo extraiga antes de abrirlo. Solo necesito compartir ese archivo,
+no el código fuente ni los documentos personales.
+
+Para regenerar la copia después de hacer cambios, ejecuto:
+
+```sh
+npm run build:portable
+```
+
+La salida `portable/` está excluida de Git. La copia se verificó en Chrome
+de macOS mediante `file://`, con la red deshabilitada. Todavía necesito
+comprobarla en Chrome o Edge de Windows.
+
+## Cómo trabajo en el proyecto
+
+Uso Vite, JavaScript, HTML semántico, CSS, SVG y GSAP, sin framework ni
+backend. El regalo no necesita cuentas, analítica, fuentes remotas ni audio.
+
+Para instalar las dependencias y abrir el entorno de desarrollo:
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Abrir la dirección que indique Vite (si el puerto está ocupado, elegirá otro).
-
-Para probar desde un celular en la misma red de confianza:
-
-```sh
-npm run dev -- --host
-```
-
-Abrir en el celular la dirección **Network** indicada por Vite, no `localhost`.
-Esto expone el contenido personal a la red local mientras el servidor esté funcionando;
-detenerlo con `Ctrl+C` al terminar. No es una publicación en Internet.
+Abro la dirección que indique Vite. Para revisar la compilación web local:
 
 ```sh
 npm run build
 npm run preview
 ```
 
-La compilación queda en `dist/`. Debe servirse mediante HTTP; abrir
-`dist/index.html` con doble clic no es el modo de ejecución previsto.
-`preview` sirve para revisión local, no como alojamiento de producción.
+Esta compilación queda en `dist/` y necesita servirse por HTTP. Si quiero
+abrir el regalo directamente como archivo, uso la **copia portátil**, no
+`dist/index.html`.
 
-## Archivos principales
+Para probarlo desde un celular en mi misma red de confianza:
 
-- `index.html`: estructura, carta, dedicatorias y textos aprobados.
-- `src/style.css`: paleta, tipografía del sistema y composición responsive.
-- `src/main.js`: velas, acercamiento al sillón, abrazo y foco al cambiar de vista.
-- `src/cuarto.svg` y `src/pastel.svg`: escenario y pastel de la V2.
-- `src/refugio.svg`: ilustración original y simbólica, no una habitación ni un gato real.
-- `src/rincon.svg`: Hikari y Mochi simbólicos, gato y hogar compartido;
-  se anima inline en el rincón y se muestra en calma al cierre.
-- `PATH.md` y `STATUS.md`: ruta acordada y estado real del trabajo.
+```sh
+npm run dev -- --host
+```
 
-## Aprobación y entrega pendiente
+En el celular abro la dirección **Network**, no `localhost`. Mientras el
+servidor esté activo, expongo el contenido a esa red local; lo detengo con
+`Ctrl+C` al terminar.
 
-César aprobó los checkpoints 1–4 y el contenido final, incluidas las
-expresiones temporales del regalo de cumpleaños de diciembre de 2026.
-La carta conserva esa voz del momento; no se actualiza automáticamente.
+## Dónde encuentro cada cosa
 
-Quedan por decidir privacidad, alojamiento y forma de compartirlo.
-César desea que Jenci pueda conservarlo y explorar más adelante algo como
-un acceso directo. **No hay PWA, manifest, service worker, instalación ni
-soporte offline implementados.** Un acceso directo no implica funcionamiento offline.
+- `index.html`: estructura, carta y dedicatorias.
+- `src/style.css`: composición, colores, tipografía y adaptación móvil.
+- `src/main.js`: velas, acercamiento al sillón y abrazo.
+- `src/presentacion.js`: telón, apertura del sobre y reinicio general.
+- `src/paquete.js`: recorrido y textos de los seis gatos.
+- `src/cuarto.svg`, `src/pastel.svg`, `src/gatos.svg` y `src/paquete.svg`:
+  ilustraciones del cuarto y sus interacciones.
+- `src/refugio.svg` y `src/rincon.svg`: ilustraciones conservadas de la V1.
+- `scripts/portable.mjs`: generación del HTML autocontenido.
 
-No se ha subido el proyecto a un servicio externo ni configurado un remoto.
-`noindex` no protege la carta. No publicar `dist/`, los documentos personales
-ni el repositorio sin autorización explícita. La aprobación del contenido
-no es autorización para publicarlo.
+## Privacidad y conservación
 
-## Documentación
+La carta conserva mi voz y las expresiones del cumpleaños de diciembre
+de 2026; no se actualiza automáticamente.
 
-- `AGENTS.md`: reglas de colaboración, privacidad y calidad.
-- `PATH.md`: ruta y alcance; separa cierre local de distribución posterior.
-- `STATUS.md`: estado real, aprobaciones, verificaciones y límites.
-- `HIKARI_CONTEXTO_MAESTRO.md`: datos personales confirmados.
-- `HIKARI_VISION_CREATIVA.md`: referencia histórica, no lista de pendientes.
+Prefiero que Jenci pueda conservar el regalo sin depender de un alojamiento.
+La copia portátil funciona sin conexión, pero no es una PWA ni un ejecutable
+de Windows. Cualquier persona que reciba el HTML podrá leer su contenido,
+así que debo enviarlo por un canal privado.
 
-## Revisión en dispositivo real de la V1
+Publicarlo en Internet sigue siendo una decisión aparte. `noindex` no
+protege la carta y no debo subir los documentos personales ni el regalo
+sin revisar antes la privacidad.
 
-- Encender, leer y regresar a la carta desde el cierre.
-- Activar «Acurrucarnos», pulsar repetidamente y repetir al terminar.
-- Revisar vertical/horizontal, texto ampliado y movimiento reducido.
-- Confirmar que no hay recortes, desplazamiento horizontal ni saltos molestos.
+## Mi documentación
 
-La revisión automatizada local se hizo en Chrome, no en Safari ni en un
-teléfono físico. El detalle histórico se conserva en `git show v1:STATUS.md`.
+- [`PATH.md`](PATH.md): dirección del regalo y ruta acordada.
+- [`STATUS.md`](STATUS.md): avances, verificaciones y pendientes.
+- `HIKARI_CONTEXTO_MAESTRO.md`: datos confirmados de nuestra historia.
+- `HIKARI_VISION_CREATIVA.md`: exploración original, no lista de pendientes.
+- `AGENTS.md`: criterios de colaboración, cuidado y privacidad.

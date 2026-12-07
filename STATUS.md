@@ -1,6 +1,6 @@
 # Hikari — Estado actual
 
-**V2:** checkpoint 3 revisado por César. Ajustes de bienvenida, carta y
+**Versión 2.0.0:** checkpoint 3 revisado por César. Ajustes de bienvenida, carta y
 reinicio implementados en local; pendientes de su visto bueno antes de la
 revisión final. La entrega V1 permanece en la rama `v1`.
 
@@ -21,6 +21,9 @@ revisión final. La entrega V1 permanece en la rama `v1`.
 - **Revisión de César:** valorar el ritmo al abrir el regalo y al pasar del
   sobre a la carta. Queda el checkpoint 4 de revisión local completa.
   Sin publicación autorizada.
+
+- Versión sincronizada en `package.json` y lockfile; README reescrito en
+  primera persona de César, con entrega portátil e instrucciones actuales.
 
 ## Copia portátil
 
