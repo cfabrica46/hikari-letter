@@ -5,12 +5,16 @@ Regalo web de cumpleaños de César (Mochi) para Jency (Hikari).
 Sin publicar; la forma de entrega se decidirá después.
 
 La rama `v1` conserva esa entrega y su documentación. Ejecutar `v2` abre
-el cuarto de cumpleaños, diseñado para laptop con adaptación móvil. Toca el
+el telón de cumpleaños. «Abrir mi regalo» descubre el cuarto, diseñado para
+laptop con adaptación móvil. El telón reaparece al recargar o al confirmar
+«Volver a empezar». Toca el
 pastel para encender o soplar las velas, el sobre para leer o el sillón para
 acercarte a Hikari, Mochi y Saga. El abrazo y las velas conservan su estado
 al cambiar de lugar durante la visita.
 El paquete junto a los libros abre un misterio opcional: una cinta conecta a
-los seis gatos de Hikari. Se puede dejar y retomar sin interrumpir el cumpleaños.
+los seis gatos de Hikari. Cada entrada al paquete comienza con la primera
+pista, sin reiniciar el abrazo ni las velas. Al abrir el sobre, la solapa
+se levanta y sale la carta; «Leer ahora» permite saltar la transición.
 Ruta: [`PATH.md`](PATH.md). Pruebas y aprobación pendiente: [`STATUS.md`](STATUS.md).
 
 ## La experiencia guardada en `v1`

@@ -10,16 +10,40 @@
     <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body>
+    <dialog id="welcome" class="theater" aria-labelledby="welcome-title">
+      <div class="drape left" aria-hidden="true"></div><div class="drape right" aria-hidden="true"></div>
+      <div class="playbill">
+        <p class="inscription">7 de diciembre <span aria-hidden="true">✦</span> De Mochi, para ti</p>
+        <h1 id="welcome-title">Feliz cumpleaños,<br /><em>mi Hikari.</em></h1>
+        <button class="hug-button" id="open-gift" type="button" autofocus>Abrir mi regalo</button>
+        <a class="quiet-action" href="#lectura">Ir directo a la carta</a>
+      </div>
+    </dialog>
+    <dialog id="letter-opening" class="theater" aria-label="Abriendo tu carta">
+      <div class="letter-shade" aria-hidden="true"></div>
+      <div class="letter-flight" aria-hidden="true"></div>
+      <button class="skip-opening hug-button" type="button">Leer ahora →</button>
+    </dialog>
+    <dialog id="restart-dialog" aria-labelledby="restart-title">
+      <form method="dialog">
+        <p class="date">El cuarto de Hikari</p>
+        <h2 id="restart-title">¿Volver a empezar?</h2>
+        <p>Volverás al telón, con las velitas, el abrazo y el paquete como al principio.</p>
+        <div class="restart-actions"><button class="quiet-action" value="cancel" autofocus>Seguir aquí</button><button class="hug-button" value="restart">Sí, volver a empezar</button></div>
+      </form>
+    </dialog>
     <main>
       <section class="room" aria-labelledby="room-title" data-cake="ready">
         <header class="masthead">
           <span class="wordmark">hikari <i aria-hidden="true">✧</i></span>
-          <span class="inscription">Lima <b aria-hidden="true">⟶</b> Palmira</span>
+          <div class="header-actions"><span class="inscription">Lima <b aria-hidden="true">⟶</b> Palmira</span>
+            <button id="restart" class="quiet-action" type="button">Volver a empezar</button>
+          </div>
         </header>
         <div class="spread">
           <div class="invitation at-table">
             <p class="date"><span aria-hidden="true">✦</span> 7 de diciembre</p>
-            <h1 id="room-title">Un deseo <br />para tus <em>23.</em></h1>
+            <h1 id="room-title" tabindex="-1">Un deseo <br />para tus <em>23.</em></h1>
             <p class="welcome-note">Te guardé el mejor sitio, mi Hikari.<br />Hoy el cuarto entero es tuyo.</p>
             <p class="signoff">Con amor, Mochi</p>
           </div>
@@ -59,12 +83,21 @@
             </button>
             <a class="object envelope" id="sobre" href="#lectura">
               <svg aria-hidden="true" viewBox="0 0 210 130">
-                <g transform="rotate(-8 105 65)">
+                <g class="envelope-body" transform="rotate(-8 105 65)">
                   <rect x="16" y="20" width="177" height="98" rx="3" fill="#311e30" opacity=".5"/>
                   <rect x="13" y="15" width="177" height="98" rx="3" fill="#eed1af" stroke="#b68b77" stroke-width="2"/>
+                  <path class="open-flap" d="m14 18 82-55q6-4 12 0l81 55Z" fill="#d6ac98" opacity="0"/>
+                  <g class="folded-sheet" opacity="0">
+                    <rect x="21" y="21" width="161" height="86" rx="2" fill="#f3e9ed"/>
+                    <text x="36" y="48" font-family="Georgia, serif" font-size="11" fill="#604358">Para mi Hikari,</text>
+                    <path d="M36 59h123m-123 9h110m-110 9h118" stroke="#bca4b1"/>
+                  </g>
+                  <path d="m14 18 82 55q6 4 12 0l81-55v94H14Z" fill="#eed1af"/>
                   <path d="m14 110 70-52m105 52-70-52M14 18l82 59q6 4 12 0l81-59" fill="none" stroke="#b08977" stroke-width="2"/>
-                  <path d="m14 17 82 55q6 4 12 0l81-55" fill="#f5dfc5"/>
-                  <circle cx="102" cy="74" r="12" fill="#944f60" stroke="#793b50" stroke-width="2"/><path d="m102 67 2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#e2a593"/>
+                  <g class="closed-flap">
+                    <path d="m14 17 82 55q6 4 12 0l81-55" fill="#f5dfc5"/>
+                    <circle cx="102" cy="74" r="12" fill="#944f60" stroke="#793b50" stroke-width="2"/><path d="m102 67 2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#e2a593"/>
+                  </g>
                 </g>
               </svg>
               <span class="object-label">Abrir mi carta</span>

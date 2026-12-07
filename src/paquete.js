@@ -38,10 +38,29 @@ const clue = parcel.querySelector('#clue-text');
 parcel.querySelector('#parcel-art').innerHTML = catArt;
 const portrait = parcel.querySelector('.cat-portrait');
 const ribbon = parcel.querySelector('.trailing-ribbon');
+const place = parcel.querySelector('.clue-place');
+const opening = { place: place.textContent, title: title.textContent, clue: clue.textContent, next: next.textContent };
 const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
 let current = -1;
 let claimed = false;
 let reaction;
+
+export function resetParcel() {
+  reaction?.revert();
+  reaction = undefined;
+  current = -1;
+  claimed = false;
+  parcel.classList.remove('solved');
+  delete parcel.dataset.cat;
+  portrait.setAttribute('href', '#cat-nicolas');
+  place.textContent = opening.place;
+  title.textContent = opening.title;
+  clue.textContent = opening.clue;
+  next.textContent = opening.next;
+  next.hidden = false;
+  trail.hidden = true;
+  for (const stop of stops.children) stop.setAttribute('aria-pressed', 'false');
+}
 
 function visit(index) {
   current = index;
@@ -50,7 +69,7 @@ function visit(index) {
   reaction?.revert();
   parcel.dataset.cat = cat.id;
   portrait.setAttribute('href', `#cat-${cat.id}`);
-  parcel.querySelector('.clue-place').textContent = cat.place;
+  place.textContent = cat.place;
   title.textContent = cat.name;
   clue.textContent = atSaga && claimed
     ? 'El regalo era para ti. La caja, según Saga, era para él.'

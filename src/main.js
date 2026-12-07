@@ -1,6 +1,7 @@
 import { gsap } from 'gsap';
 import roomArt from './cuarto.svg?raw';
-import './paquete.js';
+import { resetParcel } from './paquete.js';
+import { presentNavigation, showWelcome } from './presentacion.js';
 
 const room = document.querySelector('.room');
 const cake = document.querySelector('#cake');
@@ -99,6 +100,7 @@ cake.addEventListener('click', (event) => {
 });
 
 function focusView(event) {
+  if (event) presentNavigation(event);
   rest();
   hug?.progress(1);
   const wasAtChair = room.dataset.view === 'chair';
@@ -107,6 +109,7 @@ function focusView(event) {
   room.setAttribute('aria-labelledby', atChair ? 'sillon' : 'room-title');
   frameChair(Boolean(event) && wasAtChair !== atChair && location.hash !== '#lectura');
   if (location.hash === '#paquete') {
+    resetParcel();
     parcelView.focus({ preventScroll: true });
   } else if (atChair) {
     chairTitle.focus({ preventScroll: true });
@@ -123,6 +126,7 @@ function focusView(event) {
 
 window.addEventListener('hashchange', focusView);
 focusView();
+showWelcome();
 reducedMotion.addEventListener('change', () => {
   rest();
   hug?.progress(1);
