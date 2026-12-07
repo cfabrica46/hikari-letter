@@ -1,114 +1,148 @@
-# Hikari — Un deseo para tus 23
+# Hikari
 
-Preparé este regalo de cumpleaños para mi novia Jenci, mi Hikari.
-Yo soy César, aunque para ella soy Mochi. Quise regalarle un pequeño
-cuarto donde pudiera celebrar, leer lo que le escribí y quedarse un ratito.
+Experiencia web interactiva construida con **JavaScript, SVG y GSAP**, sin
+framework de UI ni backend. Explora una habitación ilustrada mediante objetos
+interactivos, transiciones animadas y navegación nativa del navegador.
 
-**Versión 2.0.0.** Conservo la primera versión en la rama `v1`.
-La revisión local completa y la prueba en Windows siguen pendientes;
-registro las verificaciones reales en [`STATUS.md`](STATUS.md).
+El proyecto nació como un regalo de cumpleaños. Su desarrollo combina
+ilustración vectorial, animación coordinada, diseño responsive y una distribución
+alternativa en un único HTML que funciona sin conexión.
 
-## El regalo
+**Versión actual: 2.0.0.** La primera versión se conserva en la rama `v1`.
 
-Al entrar, un telón le desea feliz cumpleaños. Desde ahí puede descubrir
-el cuarto o ir directamente a la carta, sin esperas obligatorias.
+## Aspectos técnicos
 
-- Preparé un pastel con velitas **2 y 3** para que pida un deseo y las apague.
-- Guardé la carta en un sobre: al abrirlo, la hoja sale y ocupa la pantalla.
-- Dibujé a Hikari con sus rulos y a nosotros dos en el sillón, listos para
-  acurrucarnos con Saga a su lado.
-- Dejé un paquete con una cinta que pasa por sus seis gatos: Nicolás, Mimin,
-  Hechi, Iris, Salem y Saga. Es un recorrido opcional que empieza de nuevo
-  cada vez que entra, sin cambiar las velas ni el abrazo.
-- Incluí «Volver a empezar», con confirmación, para regresar al telón y
-  reiniciar todo el regalo.
+- **Escena SVG interactiva:** ilustraciones locales con elementos animables
+  de forma independiente y acercamientos mediante interpolación del `viewBox`.
+- **Animaciones con GSAP:** timelines para la entrada, la apertura del sobre,
+  las velas y los personajes. Las secuencias se completan o revierten al
+  navegar para evitar estados visuales intermedios.
+- **Navegación sin router:** fragmentos de URL, enlaces nativos y eventos
+  `hashchange`, compatibles con el historial del navegador.
+- **Estado en memoria:** las interacciones conservan su estado durante la
+  visita; el recorrido opcional del paquete se reinicia al entrar. El reinicio
+  global requiere confirmación y recarga el documento.
+- **Diseño responsive:** composición orientada a laptop y redistribución de
+  la escena en móvil, en lugar de reducir toda la ilustración.
+- **Accesibilidad:** HTML semántico, diálogos nativos, gestión del foco,
+  controles por teclado y adaptación a `prefers-reduced-motion`. La lectura
+  es accesible sin completar las demás interacciones y permite omitir la
+  transición de entrada.
+- **Distribución portátil:** un script reutiliza el build de Vite para
+  incorporar JavaScript, CSS e ilustraciones en un HTML autocontenido,
+  ejecutable mediante `file://`.
 
-Diseñé primero para su laptop y adapté la composición a móvil. Mantuve
-la lectura tranquila y una alternativa para movimiento reducido.
+## Stack
 
-## La copia que puedo entregarle
+| Tecnología | Uso |
+| --- | --- |
+| JavaScript (ES modules) | Lógica de interacción, navegación y estado |
+| HTML y CSS | Estructura semántica, composición responsive y estados visuales |
+| SVG | Ilustraciones y elementos de la escena |
+| GSAP 3 | Secuencias coordinadas y transiciones |
+| Vite 8 | Desarrollo local y compilación de producción |
+| Node.js | Script de generación de la versión portátil |
 
-`portable/Abrir mi regalo.html` contiene todo el regalo en un único archivo.
-Jenci puede guardarlo en su escritorio y abrirlo con doble clic en un
-navegador moderno: no necesita Internet, comandos, instalaciones ni Vercel.
+Sin backend, cuentas, analítica, fuentes remotas ni servicios necesarios en
+tiempo de ejecución.
 
-Si el medio de envío bloquea HTML, puedo enviárselo dentro de un ZIP para
-que lo extraiga antes de abrirlo. Solo necesito compartir ese archivo,
-no el código fuente ni los documentos personales.
+## Desarrollo local
 
-Para regenerar la copia después de hacer cambios, ejecuto:
-
-```sh
-npm run build:portable
-```
-
-La salida `portable/` está excluida de Git. La copia se verificó en Chrome
-de macOS mediante `file://`, con la red deshabilitada. Todavía necesito
-comprobarla en Chrome o Edge de Windows.
-
-## Cómo trabajo en el proyecto
-
-Uso Vite, JavaScript, HTML semántico, CSS, SVG y GSAP, sin framework ni
-backend. El regalo no necesita cuentas, analítica, fuentes remotas ni audio.
-
-Para instalar las dependencias y abrir el entorno de desarrollo:
+Requiere **Node.js 22.12+** y npm.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Abro la dirección que indique Vite. Para revisar la compilación web local:
+Abrir la dirección que indique Vite.
+
+### Scripts
+
+| Comando | Resultado |
+| --- | --- |
+| `npm run dev` | Servidor de desarrollo con Vite |
+| `npm run build` | Compilación web en `dist/` |
+| `npm run preview` | Servidor local para revisar la compilación web |
+| `npm run build:portable` | HTML autocontenido en `portable/Abrir mi regalo.html` |
+
+Para revisar el build web:
 
 ```sh
 npm run build
 npm run preview
 ```
 
-Esta compilación queda en `dist/` y necesita servirse por HTTP. Si quiero
-abrir el regalo directamente como archivo, uso la **copia portátil**, no
-`dist/index.html`.
-
-Para probarlo desde un celular en mi misma red de confianza:
+Para probar desde otro dispositivo en la misma red:
 
 ```sh
 npm run dev -- --host
 ```
 
-En el celular abro la dirección **Network**, no `localhost`. Mientras el
-servidor esté activo, expongo el contenido a esa red local; lo detengo con
-`Ctrl+C` al terminar.
+Usar la dirección **Network** que muestra Vite. Esta opción expone el servidor
+a la red local; utilizarla solo en una red de confianza y detenerlo al terminar.
 
-## Dónde encuentro cada cosa
+## Build web y versión portátil
 
-- `index.html`: estructura, carta y dedicatorias.
-- `src/style.css`: composición, colores, tipografía y adaptación móvil.
-- `src/main.js`: velas, acercamiento al sillón y abrazo.
-- `src/presentacion.js`: telón, apertura del sobre y reinicio general.
-- `src/paquete.js`: recorrido y textos de los seis gatos.
-- `src/cuarto.svg`, `src/pastel.svg`, `src/gatos.svg` y `src/paquete.svg`:
-  ilustraciones del cuarto y sus interacciones.
-- `src/refugio.svg` y `src/rincon.svg`: ilustraciones conservadas de la V1.
-- `scripts/portable.mjs`: generación del HTML autocontenido.
+La salida estándar de `npm run build` se sirve por **HTTP**. No está pensada
+para abrir `dist/index.html` directamente desde el sistema de archivos.
 
-## Privacidad y conservación
+Para generar la alternativa sin servidor:
 
-La carta conserva mi voz y las expresiones del cumpleaños de diciembre
-de 2026; no se actualiza automáticamente.
+```sh
+npm run build:portable
+```
 
-Prefiero que Jenci pueda conservar el regalo sin depender de un alojamiento.
-La copia portátil funciona sin conexión, pero no es una PWA ni un ejecutable
-de Windows. Cualquier persona que reciba el HTML podrá leer su contenido,
-así que debo enviarlo por un canal privado.
+El script [`scripts/portable.mjs`](scripts/portable.mjs):
 
-Publicarlo en Internet sigue siendo una decisión aparte. `noindex` no
-protege la carta y no debo subir los documentos personales ni el regalo
-sin revisar antes la privacidad.
+1. Ejecuta Vite con `write: false`, recursos inline y sin precarga de módulos.
+2. Genera JavaScript en formato **IIFE**, sin carga de módulos por `file://`.
+3. Inserta CSS y JavaScript dentro del HTML y comprueba que no queden archivos
+   de salida sin incorporar.
+4. Escribe `portable/Abrir mi regalo.html`.
 
-## Mi documentación
+El archivo resultante se abre en un navegador moderno sin instalación,
+conexión ni servidor. No es una PWA ni un ejecutable nativo. Tanto `dist/`
+como `portable/` están excluidos de Git.
 
-- [`PATH.md`](PATH.md): dirección del regalo y ruta acordada.
-- [`STATUS.md`](STATUS.md): avances, verificaciones y pendientes.
-- `HIKARI_CONTEXTO_MAESTRO.md`: datos confirmados de nuestra historia.
-- `HIKARI_VISION_CREATIVA.md`: exploración original, no lista de pendientes.
-- `AGENTS.md`: criterios de colaboración, cuidado y privacidad.
+## Estructura
+
+```text
+index.html              Estructura, contenido y controles
+src/
+  main.js               Escena, velas, cámara SVG y personajes
+  presentacion.js       Entrada, apertura del sobre y reinicio
+  paquete.js            Recorrido interactivo opcional
+  style.css             Composición, estados visuales y responsive
+  cuarto.svg            Ilustración principal
+  pastel.svg            Ilustración del pastel
+  gatos.svg             Ilustraciones del recorrido
+  paquete.svg           Ilustración del paquete
+  refugio.svg           Recurso conservado de la V1
+  rincon.svg            Recurso conservado de la V1
+scripts/
+  portable.mjs          Generador del HTML autocontenido
+```
+
+## Verificación y límites
+
+Las verificaciones registradas incluyen compilación y recorridos en Chrome
+headless a **1280 × 720**, **390 × 844** y **320 × 568**, con teclado, toque
+emulado, navegación de regreso, reinicio y movimiento reducido.
+
+La versión portátil se verificó en Chrome de macOS mediante `file://`, con
+la red deshabilitada y sin solicitudes HTTP ni excepciones JavaScript en los
+recorridos probados.
+
+**Pendiente:** revisión local completa, dispositivos físicos, Windows/Edge,
+Safari y lector de pantalla. Estas comprobaciones no constituyen una suite
+automatizada de regresión; el proyecto no incluye un comando `test`.
+
+El detalle de avances y verificaciones está en [`STATUS.md`](STATUS.md).
+
+## Privacidad
+
+El proyecto contiene contenido personal. El build portátil facilita su
+distribución, pero no lo cifra: cualquier persona con acceso al HTML puede
+leerlo. Antes de publicar el código o los artefactos, revisar el contenido
+y los documentos incluidos. `noindex` no es un mecanismo de control de acceso.

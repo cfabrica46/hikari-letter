@@ -22,8 +22,8 @@ revisión final. La entrega V1 permanece en la rama `v1`.
   sobre a la carta. Queda el checkpoint 4 de revisión local completa.
   Sin publicación autorizada.
 
-- Versión sincronizada en `package.json` y lockfile; README reescrito en
-  primera persona de César, con entrega portátil e instrucciones actuales.
+- Versión sincronizada en `package.json` y lockfile; README orientado a
+  visitantes de GitHub, con stack, arquitectura, builds y límites de verificación.
 
 ## Copia portátil
 
