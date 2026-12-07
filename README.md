@@ -1,5 +1,7 @@
 # Hikari
 
+![Vista de la habitación interactiva de Hikari](docs/images/portada.jpeg)
+
 Experiencia web interactiva construida con **JavaScript, SVG y GSAP**, sin
 framework de UI ni backend. Explora una habitación ilustrada mediante objetos
 interactivos, transiciones animadas y navegación nativa del navegador.
