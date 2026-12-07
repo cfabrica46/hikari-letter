@@ -21,3 +21,13 @@ revisión final. La entrega V1 permanece en la rama `v1`.
 - **Revisión de César:** valorar el ritmo al abrir el regalo y al pasar del
   sobre a la carta. Queda el checkpoint 4 de revisión local completa.
   Sin publicación autorizada.
+
+## Copia portátil
+
+- Creado `portable/Abrir mi regalo.html` (138 KB), autocontenido. Se abre con
+  doble clic, sin comandos ni servidor. Regenerar con `npm run build:portable`.
+  Sin nuevas dependencias; salida excluida de Git.
+- Verificado en Chrome de macOS por `file://`, con red deshabilitada:
+  telón, imágenes, pastel, transición a la carta, abrazo, seis gatos,
+  reentrada al paquete y reinicio general. Sin excepciones JS ni solicitudes
+  HTTP. Windows/Edge pendiente de prueba real.

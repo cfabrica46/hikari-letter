@@ -78,3 +78,12 @@ juegos ni nuevas dependencias.
 **Hasta aquí llega esta etapa:** acordar y documentar la ruta. El prototipo
 comienza después de la revisión de César. Publicación, alojamiento y forma de
 entrega siguen siendo decisiones separadas.
+
+## Copia portátil acordada
+
+César eligió además un único HTML para que Jenci lo abra desde su escritorio
+de Windows, sin comandos, conexión ni dependencia de Vercel. Generar con
+`npm run build:portable`; salida `portable/Abrir mi regalo.html`.
+Se conserva el desarrollo web habitual y no se añade infraestructura.
+Verificar apertura directa mediante `file://`; confirmar en Windows antes
+de la entrega. Esta copia no autoriza publicar el regalo en Internet.

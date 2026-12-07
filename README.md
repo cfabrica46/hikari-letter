@@ -30,6 +30,19 @@ analítica, cuentas, almacenamiento remoto ni recursos personales externos.
 
 ## Desarrollo
 
+### Copia portátil para Jenci
+
+El archivo `portable/Abrir mi regalo.html` contiene el regalo completo y
+se abre con doble clic en un navegador moderno, sin Internet ni servidor.
+Solo enviar ese HTML, no el proyecto ni los documentos personales.
+Si el medio de envío bloquea HTML, enviarlo dentro de un ZIP y pedirle
+que lo extraiga antes de abrirlo.
+
+Para regenerarlo después de editar el regalo: `npm run build:portable`.
+La carpeta `portable/` es una salida generada, excluida de Git.
+Probado con `file://` y red deshabilitada en Chrome de macOS; pendiente
+comprobar en Chrome o Edge de Windows.
+
 ```sh
 npm ci
 npm run dev
