@@ -5,9 +5,10 @@ Regalo web de cumpleaños de César (Mochi) para Jency (Hikari).
 Sin publicar; la forma de entrega se decidirá después.
 
 La rama `v1` conserva esa entrega y su documentación. Ejecutar `v2` abre
-el primer prototipo del cuarto de cumpleaños, diseñado para laptop con
-adaptación móvil: toca el pastel para encender o soplar las velas y el
-sobre para leer. Al volver, el cuarto conserva su estado durante la visita.
+el cuarto de cumpleaños, diseñado para laptop con adaptación móvil. Toca el
+pastel para encender o soplar las velas, el sobre para leer o el sillón para
+acercarte a Hikari, Mochi y Saga. El abrazo y las velas conservan su estado
+al cambiar de lugar durante la visita.
 Ruta: [`PATH.md`](PATH.md). Pruebas y aprobación pendiente: [`STATUS.md`](STATUS.md).
 
 ## La experiencia guardada en `v1`
@@ -53,7 +54,7 @@ La compilación queda en `dist/`. Debe servirse mediante HTTP; abrir
 
 - `index.html`: estructura, carta, dedicatorias y textos aprobados.
 - `src/style.css`: paleta, tipografía del sistema y composición responsive.
-- `src/main.js`: ciclo de las velas, celebración y foco al entrar y salir de la carta.
+- `src/main.js`: velas, acercamiento al sillón, abrazo y foco al cambiar de vista.
 - `src/cuarto.svg` y `src/pastel.svg`: escenario y pastel de la V2.
 - `src/refugio.svg`: ilustración original y simbólica, no una habitación ni un gato real.
 - `src/rincon.svg`: Hikari y Mochi simbólicos, gato y hogar compartido;
