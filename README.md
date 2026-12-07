@@ -112,6 +112,11 @@ El script [`scripts/portable.mjs`](scripts/portable.mjs):
    de salida sin incorporar.
 4. Escribe `portable/Abrir mi regalo.html`.
 
+Incluye el estado actual del código, también la música y los efectos de
+Web Audio; no requiere archivos de audio externos. Puedo ejecutar
+`node /ruta/al/proyecto/scripts/portable.mjs` desde otro directorio:
+las rutas se resuelven respecto al propio script.
+
 El archivo resultante se abre en un navegador moderno sin instalación,
 conexión ni servidor. No es una PWA ni un ejecutable nativo. Tanto `dist/`
 como `portable/` están excluidos de Git.

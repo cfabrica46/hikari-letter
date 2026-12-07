@@ -15,7 +15,7 @@
   ancho de 320 px sin desbordamiento horizontal. Capturas revisadas.
 - Falta la escucha de César para validar timbre, volumen y personalidad:
   verificar una señal no sustituye una revisión auditiva. Sin prueba física
-  de Windows/Safari. No integrado en `main` ni regenerado el HTML portátil.
+   de Windows/Safari. El portátil actual ya incluye el sonido; véase abajo.
 
 **Versión 2.0.0:** checkpoint 3 revisado por César. Ajustes de bienvenida, carta y
 reinicio implementados en local; pendientes de su visto bueno antes de la
@@ -44,10 +44,14 @@ revisión final. La entrega V1 permanece en la rama `v1`.
 
 ## Copia portátil
 
-- Creado `portable/Abrir mi regalo.html` (138 KB), autocontenido. Se abre con
+- Regenerado `portable/Abrir mi regalo.html` (144 KB), con música y efectos.
+  El script resuelve rutas desde su ubicación y comprueba un único bundle.
+  Se abre con
   doble clic, sin comandos ni servidor. Regenerar con `npm run build:portable`.
   Sin nuevas dependencias; salida excluida de Git.
 - Verificado en Chrome de macOS por `file://`, con red deshabilitada:
   telón, imágenes, pastel, transición a la carta, abrazo, seis gatos,
   reentrada al paquete y reinicio general. Sin excepciones JS ni solicitudes
-  HTTP. Windows/Edge pendiente de prueba real.
+  HTTP. En la copia con sonido también se comprobó señal de audio no nula
+  tras un gesto real, apertura de carta, abrazo, gatos y reinicio sin red.
+  Windows/Edge pendiente de prueba real.
